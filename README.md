@@ -1,29 +1,38 @@
 # 🎥 Rec. Cap - Gravador de Tela
 
-Um aplicativo simples, rápido e eficiente para gravação de tela, ideal para criar tutoriais, registrar gameplays, reuniões ou demonstrações de software.
+Um aplicativo simples, rápido e eficiente para gravação de tela no Android, desenvolvido com Kotlin e Jetpack Compose (Material Design 3).
 
-![Status do Projeto](https://img.shields.io/badge/status-em%20desenvolvimento-yellow)
+![Status do Projeto](https://img.shields.io/badge/status-ativo-brightgreen)
 ![Licença](https://img.shields.io/badge/license-MIT-blue)
 
 ## ✨ Funcionalidades
 
-- **Gravação de Tela:** Capture a tela inteira, uma janela específica ou uma área personalizada.
-- **Captura de Áudio:** Grave o áudio do sistema, do microfone ou ambos simultaneamente.
-- **Qualidade Ajustável:** Escolha a resolução e a taxa de quadros (FPS) desejadas.
-- **Atalhos Rápidos:** Inicie, pause e finalize gravações com praticidade.
-- **Exportação Fácil:** Salve seus vídeos em formatos populares (como MP4).
+- **Gravação de Tela Nativa:** Captura de alta fidelidade com MediaCodec e múltiplos codecs (AVC, HEVC, VP9, AV1).
+- **Captura de Áudio Flexível:** Grave o áudio do sistema, do microfone ou ambos simultaneamente com mixagem automática.
+- **Perfil de Captura:** Ajuste resolução, taxa de quadros (FPS), taxa de bits e orientação contínua.
+- **Ferramentas de Desenho na Tela:** Pincel, setas, retângulos e formas geométricas durante a gravação.
+- **Controles Privilegiados:** Compatibilidade com Shizuku, Dhizuku e Root para recursos avançados.
+- **Biblioteca Integrada:** Reproduza, compartilhe e gerencie gravações diretamente pelo app.
 
-## 🚀 Como Executar o Projeto
+## 📦 Baixar o APK
+
+Você pode baixar a versão mais recente diretamente na aba [Releases](https://github.com/robsonsilvadosanjos/Rec.-Cap-Gravador-de-tela/releases).
+
+## 🚀 Como Executar o Projeto Localmente
 
 ### Pré-requisitos
 
-Antes de começar, você vai precisar ter o [Git](https://git-scm.com) instalado em sua máquina, além das ferramentas de compilação ou ambiente de execução correspondentes ao projeto (como Android Studio, SDK ou dependências listadas na pasta do código).
+- JDK 17
+- Android Studio Hedgehog ou superior
 
 ### Passo a passo
 
 1. Clone este repositório:
    ```bash
-   git clone [https://github.com/robsonsilvadosanjos/Rec.-Cap-Gravador-de-tela.git](https://github.com/robsonsilvadosanjos/Rec.-Cap-Gravador-de-tela.git)
+   git clone https://github.com/robsonsilvadosanjos/Rec.-Cap-Gravador-de-tela.git
+   ```
 
-
-
+2. Compile o APK de desenvolvimento:
+   ```bash
+   ./gradlew assembleDebug
+   ```

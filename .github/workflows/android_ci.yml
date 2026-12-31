@@ -1,9 +1,16 @@
-name: Android Release CI
+name: Build and Release APK
 
 on:
   push:
+    branches:
+      - main
+      - master
     tags:
       - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   release:
@@ -28,10 +35,25 @@ jobs:
     - name: Build Debug APK
       run: ./gradlew assembleDebug
 
+    - name: Determine Release Tag
+      id: tag_info
+      run: |
+        if [ "${{ github.ref_type }}" = "tag" ]; then
+          echo "tag=${{ github.ref_name }}" >> $GITHUB_OUTPUT
+          echo "title=Release ${{ github.ref_name }}" >> $GITHUB_OUTPUT
+        else
+          echo "tag=v1.0.${{ github.run_number }}" >> $GITHUB_OUTPUT
+          echo "title=Release v1.0.${{ github.run_number }}" >> $GITHUB_OUTPUT
+        fi
+
     - name: Create GitHub Release and Upload APK
       uses: softprops/action-gh-release@v2
       with:
-        files: app/build/outputs/apk/debug/app-debug.apk
+        tag_name: ${{ steps.tag_info.outputs.tag }}
+        name: ${{ steps.tag_info.outputs.title }}
+        files: app/build/outputs/apk/debug/*.apk
         generate_release_notes: true
+        draft: false
+        prerelease: false
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
