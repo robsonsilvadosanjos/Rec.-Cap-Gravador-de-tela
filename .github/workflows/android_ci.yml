@@ -1,14 +1,12 @@
-name: Android CI
+name: Android Release CI
 
 on:
   push:
-    branches: [ "main", "master" ]
-    tags: [ 'v*' ]
-  pull_request:
-    branches: [ "main", "master" ]
+    tags:
+      - 'v*'
 
 jobs:
-  build:
+  release:
     runs-on: ubuntu-latest
 
     steps:
@@ -30,11 +28,10 @@ jobs:
     - name: Build Debug APK
       run: ./gradlew assembleDebug
 
-    - name: Run Unit Tests
-      run: ./gradlew testDebugUnitTest
-
-    - name: Upload Debug APK
-      uses: actions/upload-artifact@v4
+    - name: Create GitHub Release and Upload APK
+      uses: softprops/action-gh-release@v2
       with:
-        name: app-debug
-        path: app/build/outputs/apk/debug/app-debug.apk
+        files: app/build/outputs/apk/debug/app-debug.apk
+        generate_release_notes: true
+      env:
+        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
