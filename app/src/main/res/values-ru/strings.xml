@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rec. Cap</string>
+    <string name="tile_label">Rec. Cap</string>
+    <string name="nav_studio">Студия</string>
+    <string name="nav_library">Записи</string>
+    <string name="nav_settings">Настройки</string>
+    <string name="settings_title">Настройки</string>
+    <string name="nav_about">О приложении</string>
+
+    <string name="studio_subtitle">Высокоточная запись экрана</string>
+    <string name="status_idle">Готов к записи</string>
+    <string name="status_countdown">Старт через %dс</string>
+    <string name="status_recording">Идёт запись</string>
+    <string name="status_paused">Пауза</string>
+
+    <string name="btn_start_recording">Начать запись</string>
+    <string name="btn_stop_recording">Стоп</string>
+    <string name="btn_pause">Пауза</string>
+    <string name="btn_resume">Продолжить</string>
+    <string name="btn_cancel">Отмена</string>
+    <string name="btn_mute">Без звука</string>
+    <string name="btn_unmute">Вкл. звук</string>
+    <string name="btn_draw">Рисовать</string>
+    <string name="btn_camera">Камера</string>
+
+    <string name="quick_config_title">Профиль захвата</string>
+    <string name="video_codec">Видеокодек</string>
+    <string name="fps_label">Частота кадров</string>
+    <string name="bitrate_label">Битрейт</string>
+    <string name="bitrate_auto">Авто</string>
+    <string name="orientation_label">Ориентация</string>
+    <string name="orientation_auto">Авто (непрерывная)</string>
+    <string name="orientation_portrait">Портретная</string>
+    <string name="orientation_landscape">Альбомная</string>
+    <string name="orientation_auto_hint">Следит за поворотами в одном непрерывном видео, вписывая кадр с чёрными полосами при необходимости.</string>
+    <string name="audio_source_label">Источник звука</string>
+    <string name="audio_none">Без звука</string>
+    <string name="audio_mic">Микрофон</string>
+    <string name="audio_internal">Внутренний звук</string>
+    <string name="audio_both">Внутренний + Микрофон</string>
+    <string name="audio_sample_rate">Частота дискретизации</string>
+    <string name="audio_bitrate">Битрейт аудио</string>
+    <string name="countdown_label">Таймер</string>
+    <string name="countdown_off">Выкл.</string>
+    <string name="storage_location_label">Папка сохранения</string>
+    <string name="storage_default">Movies / Rec. Cap</string>
+    <string name="storage_choose">Выбрать папку</string>
+    <string name="storage_reset">По умолчанию</string>
+
+    <string name="floating_controls_title">Плавающая панель</string>
+    <string name="floating_enabled">Включить плавающую панель</string>
+    <string name="floating_style_label">Макет панели</string>
+    <string name="floating_horizontal">Горизонтальный</string>
+    <string name="floating_edge_dock">Прилипание к краю</string>
+    <string name="floating_edge_dock_desc">Фиксировать кнопку у края экрана</string>
+    <string name="floating_buttons_title">Быстрые кнопки</string>
+    <string name="floating_btn_pause">Пауза / Продолжить</string>
+    <string name="floating_btn_mute">Выкл. микрофон</string>
+    <string name="floating_btn_camera">Камера PIP</string>
+    <string name="floating_btn_draw">Рисование на экране</string>
+    <string name="floating_btn_stop">Остановить запись</string>
+
+    <string name="drawing_title">Рисование на экране</string>
+    <string name="drawing_pen">Перо</string>
+    <string name="drawing_arrow">Стрелка</string>
+    <string name="drawing_rect">Прямоугольник</string>
+    <string name="drawing_circle">Круг</string>
+    <string name="drawing_line">Линия</string>
+    <string name="drawing_eraser">Ластик</string>
+    <string name="drawing_undo">Отменить</string>
+    <string name="drawing_redo">Повторить</string>
+    <string name="drawing_clear">Очистить</string>
+    <string name="drawing_color">Цвет</string>
+    <string name="drawing_brush_size">Размер кисти</string>
+    <string name="drawing_touch_through">Сквозное касание</string>
+    <string name="drawing_touch_through_on">Сквозной режим активен — нажимайте на приложения ниже</string>
+    <string name="drawing_close">Готово</string>
+
+    <string name="privileged_title">Расширенное управление</string>
+    <string name="privileged_backend_label">Привилегированный бэкенд</string>
+    <string name="backend_shizuku">Shizuku (по умолчанию)</string>
+    <string name="backend_dhizuku">Dhizuku</string>
+    <string name="backend_root">Root</string>
+    <string name="backend_none">Стандартный</string>
+    <string name="backend_locked_note">Бэкенд нельзя сменить во время записи.</string>
+    <string name="backend_fallback_note">Если бэкенд недоступен, обычная запись экрана остаётся доступной. Android может запросить подтверждение захвата экрана.</string>
+    <string name="backend_status_available">Доступен и авторизован</string>
+    <string name="backend_status_installed_unauthorized">Установлен — дайте доступ</string>
+    <string name="backend_status_unavailable">Недоступен</string>
+    <string name="backend_refresh">Обновить статус</string>
+    <string name="backend_grant_all">Выдать права</string>
+
+    <string name="priv_show_taps">Показывать нажатия</string>
+    <string name="priv_show_taps_desc">Автоматически включать показ касаний при записи</string>
+    <string name="priv_immersive">Полноэкранный режим</string>
+    <string name="priv_immersive_desc">Скрывать системные панели во время записи</string>
+    <string name="priv_enhanced_audio">Улучшенный внутренний звук</string>
+    <string name="priv_enhanced_audio_desc">Маршрутизация звука через Shizuku</string>
+    <string name="priv_fewer_prompts">Меньше подтверждений</string>
+    <string name="priv_fewer_prompts_desc">Запуск записи с меньшим числом системных окон</string>
+
+    <string name="state_ready">Готово</string>
+    <string name="state_active">Активно</string>
+    <string name="state_needs_shizuku_root">Требуется Shizuku или Root</string>
+    <string name="state_unavailable">Недоступно</string>
+    <string name="dhizuku_note">Dhizuku использует службу владельца устройства и уже выданные права. Shell-опции недоступны без Shizuku или Root.</string>
+
+    <string name="library_empty_title">Записей пока нет</string>
+    <string name="library_empty_desc">Нажмите «Начать запись» в Студии или используйте плитку быстрых настроек.</string>
+    <string name="recording_play">Воспроизвести</string>
+    <string name="recording_share">Поделиться</string>
+    <string name="recording_delete">Удалить</string>
+    <string name="recording_deleted">Запись удалена</string>
+
+    <string name="settings_appearance">Оформление</string>
+    <string name="dynamic_colors">Динамические цвета</string>
+    <string name="dynamic_colors_desc">Адаптировать палитру под обои системы</string>
+    <string name="appearance_style_label">Стиль оформления</string>
+    <string name="style_liquid_glass">Liquid Glass</string>
+    <string name="style_midnight_pulse">Полночный синий</string>
+    <string name="preview_new_layout">Предпросмотр</string>
+    <string name="preview_mode_badge">Режим предпросмотра</string>
+    <string name="preview_apply">Применить</string>
+    <string name="preview_capture_live">Захват экрана</string>
+    <string name="preview_helper_hint">Выберите звук выше или нажмите центральную кнопку для записи.</string>
+    <string name="language_label">Язык</string>
+    <string name="language_system">Системный</string>
+    <string name="permissions_title">Статус разрешений</string>
+    <string name="perm_overlay">Поверх других окон</string>
+    <string name="perm_audio">Микрофон</string>
+    <string name="perm_camera">Камера</string>
+    <string name="perm_notifications">Уведомления</string>
+    <string name="perm_granted">Разрешено</string>
+    <string name="perm_grant">Выдать</string>
+
+    <string name="about_version">Версия</string>
+    <string name="about_engine">Движок захвата</string>
+    <string name="about_engine_desc">Нативный MediaProjection + аппаратный кодер</string>
+    <string name="about_licenses">Открытые лицензии</string>
+    <string name="about_contributors">Участники</string>
+    <string name="about_updates">Обновления и изменения</string>
+    <string name="about_check_updates">Проверить обновления</string>
+    <string name="about_up_to_date">Установлена последняя версия (v1.0.0)</string>
+    <string name="settings_about_desc">Rec. Cap v1.0.0 • Лицензии и обновления</string>
+    <string name="btn_back">Назад</string>
+    <string name="capture_profile_open_desc">Кодек, FPS, битрейт, звук и папка</string>
+
+    <string name="notif_channel_name">Запись экрана</string>
+    <string name="notif_channel_desc">Управление активной записью</string>
+    <string name="notif_recording_title">Rec. Cap записывает</string>
+    <string name="notif_paused_title">Rec. Cap на паузе</string>
+    <string name="notif_tap_to_open">Нажмите, чтобы открыть студию</string>
+</resources>

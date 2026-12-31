@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rec. Cap</string>
+    <string name="tile_label">Rec. Cap</string>
+    <string name="nav_studio">اسٹوڈیو</string>
+    <string name="nav_library">لائبریری</string>
+    <string name="nav_settings">ترتیبات</string>
+    <string name="settings_title">ترتیبات</string>
+    <string name="nav_about">متعلق</string>
+
+    <string name="studio_subtitle">اعلیٰ معیار کی اسکرین ریکارڈنگ</string>
+    <string name="status_idle">ریکارڈنگ کے لیے تیار</string>
+    <string name="status_countdown">%d سیکنڈ میں شروع</string>
+    <string name="status_recording">ریکارڈنگ جاری</string>
+    <string name="status_paused">وقفہ</string>
+
+    <string name="btn_start_recording">ریکارڈنگ شروع کریں</string>
+    <string name="btn_stop_recording">روکیں</string>
+    <string name="btn_pause">توقف</string>
+    <string name="btn_resume">دوبارہ شروع</string>
+    <string name="btn_cancel">منسوخ</string>
+    <string name="btn_mute">خاموش</string>
+    <string name="btn_unmute">آواز چالو</string>
+    <string name="btn_draw">ڈرائنگ</string>
+    <string name="btn_camera">کیمرہ</string>
+
+    <string name="quick_config_title">کیپچر پروفائل</string>
+    <string name="video_codec">ویڈیو کوڈیک</string>
+    <string name="fps_label">فریم ریٹ</string>
+    <string name="bitrate_label">بٹ ریٹ</string>
+    <string name="bitrate_auto">خودکار</string>
+    <string name="orientation_label">رخ</string>
+    <string name="orientation_auto">خودکار (مسلسل)</string>
+    <string name="orientation_portrait">عمودی</string>
+    <string name="orientation_landscape">افقی</string>
+    <string name="orientation_auto_hint">ایک مسلسل ویڈیو میں پورٹریٹ اور لینڈاسکیپ تبدیلی کو فالو کرتا ہے اور ضرورت پڑنے پر سیاہ پٹیوں کے ساتھ فٹ کرتا ہے۔</string>
+    <string name="audio_source_label">آڈیو سورس</string>
+    <string name="audio_none">خاموش (بغیر آواز)</string>
+    <string name="audio_mic">مائیکروفون</string>
+    <string name="audio_internal">اندرونی آڈیو</string>
+    <string name="audio_both">اندرونی + مائیک</string>
+    <string name="audio_sample_rate">سیمپل ریٹ</string>
+    <string name="audio_bitrate">آڈیو بٹ ریٹ</string>
+    <string name="countdown_label">کاؤنٹ ڈاؤن</string>
+    <string name="countdown_off">بند</string>
+    <string name="storage_location_label">اسٹوریج مقام</string>
+    <string name="storage_default">Movies / Rec. Cap</string>
+    <string name="storage_choose">فولڈر منتخب کریں</string>
+    <string name="storage_reset">ڈیفالٹ بحال کریں</string>
+
+    <string name="floating_controls_title">فلوٹنگ کنٹرولز</string>
+    <string name="floating_enabled">فلوٹنگ اوورلے فعال کریں</string>
+    <string name="floating_style_label">اوورلے لے آؤٹ</string>
+    <string name="floating_horizontal">افقی</string>
+    <string name="floating_edge_dock">کنارے پر ڈاکنگ</string>
+    <string name="floating_edge_dock_desc">فلوٹنگ ہینڈل کو اسکرین کے کنارے سے جوڑیں</string>
+    <string name="floating_buttons_title">ظاہری کوئیک بٹنز</string>
+    <string name="floating_btn_pause">توقف / دوبارہ شروع</string>
+    <string name="floating_btn_mute">مائیک خاموش کریں</string>
+    <string name="floating_btn_camera">فیس کیم PIP</string>
+    <string name="floating_btn_draw">اسکرین ڈرائنگ</string>
+    <string name="floating_btn_stop">ریکارڈنگ بند کریں</string>
+
+    <string name="drawing_title">اسکرین ڈرائنگ</string>
+    <string name="drawing_pen">قلم</string>
+    <string name="drawing_arrow">تیر</string>
+    <string name="drawing_rect">مستطیل</string>
+    <string name="drawing_circle">دائرہ</string>
+    <string name="drawing_line">لکیر</string>
+    <string name="drawing_eraser">ریزر</string>
+    <string name="drawing_undo">ان ڈو</string>
+    <string name="drawing_redo">ری ڈو</string>
+    <string name="drawing_clear">صاف کریں</string>
+    <string name="drawing_color">رنگ</string>
+    <string name="drawing_brush_size">برش سائز</string>
+    <string name="drawing_touch_through">ٹچ تھرو</string>
+    <string name="drawing_touch_through_on">ٹچ تھرو فعال — نیچے ایپس استعمال کریں</string>
+    <string name="drawing_close">ڈرائنگ مکمل</string>
+
+    <string name="privileged_title">اعلیٰ ریکارڈنگ کنٹرولز</string>
+    <string name="privileged_backend_label">پریویلجڈ بیک اینڈ</string>
+    <string name="backend_shizuku">Shizuku (ڈیفالٹ)</string>
+    <string name="backend_dhizuku">Dhizuku</string>
+    <string name="backend_root">Root</string>
+    <string name="backend_none">معیاری (بغیر بیک اینڈ)</string>
+    <string name="backend_locked_note">ریکارڈنگ کے دوران منتخب بیک اینڈ تبدیل نہیں کیا جا سکتا۔</string>
+    <string name="backend_fallback_note">اگر دستیاب نہ ہو یا مسترد ہو جائے تو عام اسکرین ریکارڈنگ دستیاب رہتی ہے۔ اینڈرائیڈ او ایس اور ڈیوائس کے مطابق اسکرین کیپچر کی تصدیق طلب کر سکتا ہے۔</string>
+    <string name="backend_status_available">دستیاب اور مجاز</string>
+    <string name="backend_status_installed_unauthorized">انسٹال ہے — رسائی دیں</string>
+    <string name="backend_status_unavailable">دستیاب نہیں</string>
+    <string name="backend_refresh">حالت تازہ کریں</string>
+    <string name="backend_grant_all">خودکار اجازتیں دیں</string>
+
+    <string name="priv_show_taps">خودکار ٹیپس دکھائیں</string>
+    <string name="priv_show_taps_desc">ریکارڈنگ کے دوران ٹچ اشارے دکھائیں</string>
+    <string name="priv_immersive">خودکار ایمرسیو موڈ</string>
+    <string name="priv_immersive_desc">صاف ریکارڈنگ کے لیے سسٹم بارز چھپائیں</string>
+    <string name="priv_enhanced_audio">بہتر اندرونی آڈیو</string>
+    <string name="priv_enhanced_audio_desc">Shizuku کے ذریعے بہتر اندرونی آڈیو روٹنگ</string>
+    <string name="priv_fewer_prompts">کم تصدیقی مراحل</string>
+    <string name="priv_fewer_prompts_desc">کم سسٹم تصدیقی مراحل کے ساتھ ریکارڈنگ شروع کریں</string>
+
+    <string name="state_ready">تیار</string>
+    <string name="state_active">فعال</string>
+    <string name="state_needs_shizuku_root">Shizuku یا Root درکار ہے</string>
+    <string name="state_unavailable">دستیاب نہیں</string>
+    <string name="dhizuku_note">Dhizuku اپنی ڈیوائس اونر سروس اور ایپ کو پہلے سے حاصل اجازتیں استعمال کرتا ہے۔ شیل آپشنز صرف Shizuku یا Root سے پہلے دی گئی اجازت پر دستیاب ہوں گے۔</string>
+
+    <string name="library_empty_title">ابھی کوئی ریکارڈنگ نہیں</string>
+    <string name="library_empty_desc">اسکرین کیپچر کرنے کے لیے اسٹوڈیو میں ریکارڈنگ شروع کریں یا کوئیک سیٹنگز ٹائل استعمال کریں۔</string>
+    <string name="recording_play">چلائیں</string>
+    <string name="recording_share">شیئر کریں</string>
+    <string name="recording_delete">حذف کریں</string>
+    <string name="recording_deleted">ریکارڈنگ حذف کر دی گئی</string>
+
+    <string name="settings_appearance">ظاہری شکل</string>
+    <string name="dynamic_colors">ڈائنامک سسٹم رنگ</string>
+    <string name="dynamic_colors_desc">وال پیپر پیلیٹ کے مطابق رنگ ڈھالیں</string>
+    <string name="appearance_style_label">ظاہری انداز</string>
+    <string name="style_liquid_glass">Liquid Glass</string>
+    <string name="style_midnight_pulse">مڈنائٹ بلیو</string>
+    <string name="preview_new_layout">نیا ڈیزائن دیکھیں</string>
+    <string name="preview_mode_badge">پری ویو موڈ</string>
+    <string name="preview_apply">لاگو کریں</string>
+    <string name="preview_capture_live">لائیو اسکرین</string>
+    <string name="preview_helper_hint">اوپر آڈیو منتخب کریں یا ریکارڈ کرنے کے لیے درمیانی بٹن دبائیں۔</string>
+    <string name="language_label">زبان</string>
+    <string name="language_system">سسٹم ڈیفالٹ</string>
+    <string name="permissions_title">اجازتوں کی صورتحال</string>
+    <string name="perm_overlay">دیگر ایپس پر ڈسپلے</string>
+    <string name="perm_audio">مائیکروفون</string>
+    <string name="perm_camera">کیمرہ</string>
+    <string name="perm_notifications">اطلاعات</string>
+    <string name="perm_granted">ممنوح</string>
+    <string name="perm_grant">اجازت دیں</string>
+
+    <string name="about_version">ورژن</string>
+    <string name="about_engine">کیپچر انجن</string>
+    <string name="about_engine_desc">نیٹو MediaProjection + ہارڈویئر انکوڈر</string>
+    <string name="about_licenses">اوپن سورس لائسنسز</string>
+    <string name="about_contributors">تعاون کنندگان</string>
+    <string name="about_updates">اپ ڈیٹس اور تبدیلیوں کا ریکارڈ</string>
+    <string name="about_check_updates">اپ ڈیٹس چیک کریں</string>
+    <string name="about_up_to_date">آپ تازہ ترین ورژن استعمال کر رہے ہیں (v1.0.0)</string>
+    <string name="settings_about_desc">Rec. Cap v1.0.0 • لائسنسز اور اپ ڈیٹس</string>
+    <string name="btn_back">واپس</string>
+    <string name="capture_profile_open_desc">کوڈیک، FPS، بٹ ریٹ، آڈیو اور اسٹوریج</string>
+
+    <string name="notif_channel_name">اسکرین ریکارڈنگ</string>
+    <string name="notif_channel_desc">فعال اسکرین کیپچر کے کنٹرولز</string>
+    <string name="notif_recording_title">Rec. Cap ریکارڈ کر رہا ہے</string>
+    <string name="notif_paused_title">Rec. Cap رکا ہوا ہے</string>
+    <string name="notif_tap_to_open">اسٹوڈیو کھولنے کے لیے ٹیپ کریں</string>
+</resources>

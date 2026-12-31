@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rec. Cap</string>
+    <string name="tile_label">Rec. Cap</string>
+    <string name="nav_studio">Estudio</string>
+    <string name="nav_library">Grabaciones</string>
+    <string name="nav_settings">Ajustes</string>
+    <string name="settings_title">Configuración</string>
+    <string name="nav_about">Acerca de</string>
+
+    <string name="studio_subtitle">Captura de pantalla de alta precisión</string>
+    <string name="status_idle">Listo para grabar</string>
+    <string name="status_countdown">Iniciando en %ds</string>
+    <string name="status_recording">Grabando</string>
+    <string name="status_paused">En pausa</string>
+
+    <string name="btn_start_recording">Iniciar grabación</string>
+    <string name="btn_stop_recording">Detener</string>
+    <string name="btn_pause">Pausar</string>
+    <string name="btn_resume">Reanudar</string>
+    <string name="btn_cancel">Cancelar</string>
+    <string name="btn_mute">Silenciar</string>
+    <string name="btn_unmute">Activar voz</string>
+    <string name="btn_draw">Dibujar</string>
+    <string name="btn_camera">Cámara</string>
+
+    <string name="quick_config_title">Perfil de captura</string>
+    <string name="video_codec">Códec de vídeo</string>
+    <string name="fps_label">Cuadros por segundo</string>
+    <string name="bitrate_label">Tasa de bits</string>
+    <string name="bitrate_auto">Auto</string>
+    <string name="orientation_label">Orientación</string>
+    <string name="orientation_auto">Auto (Continuo)</string>
+    <string name="orientation_portrait">Vertical</string>
+    <string name="orientation_landscape">Horizontal</string>
+    <string name="orientation_auto_hint">Sigue cambios entre vertical y horizontal en un vídeo continuo, ajustando con barras negras cuando sea necesario.</string>
+    <string name="audio_source_label">Fuente de audio</string>
+    <string name="audio_none">Silencio (Sin audio)</string>
+    <string name="audio_mic">Micrófono</string>
+    <string name="audio_internal">Audio interno</string>
+    <string name="audio_both">Interno + Mic</string>
+    <string name="audio_sample_rate">Frecuencia de muestreo</string>
+    <string name="audio_bitrate">Bitrate de audio</string>
+    <string name="countdown_label">Cuenta regresiva</string>
+    <string name="countdown_off">Desactivada</string>
+    <string name="storage_location_label">Ubicación de guardado</string>
+    <string name="storage_default">Movies / Rec. Cap</string>
+    <string name="storage_choose">Elegir carpeta</string>
+    <string name="storage_reset">Restablecer</string>
+
+    <string name="floating_controls_title">Controles flotantes</string>
+    <string name="floating_enabled">Activar panel flotante</string>
+    <string name="floating_style_label">Diseño del panel</string>
+    <string name="floating_horizontal">Horizontal</string>
+    <string name="floating_edge_dock">Acoplar al borde</string>
+    <string name="floating_edge_dock_desc">Ajustar el controlador flotante al borde de la pantalla</string>
+    <string name="floating_buttons_title">Botones rápidos visibles</string>
+    <string name="floating_btn_pause">Pausar / Reanudar</string>
+    <string name="floating_btn_mute">Silenciar micrófono</string>
+    <string name="floating_btn_camera">Cámara flotante</string>
+    <string name="floating_btn_draw">Dibujo en pantalla</string>
+    <string name="floating_btn_stop">Detener grabación</string>
+
+    <string name="drawing_title">Dibujo en pantalla</string>
+    <string name="drawing_pen">Lápiz</string>
+    <string name="drawing_arrow">Flecha</string>
+    <string name="drawing_rect">Rectángulo</string>
+    <string name="drawing_circle">Círculo</string>
+    <string name="drawing_line">Línea</string>
+    <string name="drawing_eraser">Borrador</string>
+    <string name="drawing_undo">Deshacer</string>
+    <string name="drawing_redo">Rehacer</string>
+    <string name="drawing_clear">Limpiar</string>
+    <string name="drawing_color">Color</string>
+    <string name="drawing_brush_size">Grosor</string>
+    <string name="drawing_touch_through">Tocar a través</string>
+    <string name="drawing_touch_through_on">Modo transparente activo — usa apps debajo</string>
+    <string name="drawing_close">Finalizar dibujo</string>
+
+    <string name="privileged_title">Controles avanzados de grabación</string>
+    <string name="privileged_backend_label">Motor privilegiado</string>
+    <string name="backend_shizuku">Shizuku (Predeterminado)</string>
+    <string name="backend_dhizuku">Dhizuku</string>
+    <string name="backend_root">Root</string>
+    <string name="backend_none">Estándar (Sin privilegios)</string>
+    <string name="backend_locked_note">No se puede cambiar el motor durante una grabación.</string>
+    <string name="backend_fallback_note">Si no está disponible o se deniega, la grabación normal sigue disponible. Android puede solicitar confirmación según el sistema y dispositivo.</string>
+    <string name="backend_status_available">Disponible y autorizado</string>
+    <string name="backend_status_installed_unauthorized">Instalado — Conceder acceso</string>
+    <string name="backend_status_unavailable">No disponible</string>
+    <string name="backend_refresh">Actualizar estado</string>
+    <string name="backend_grant_all">Conceder permisos</string>
+
+    <string name="priv_show_taps">Mostrar toques auto</string>
+    <string name="priv_show_taps_desc">Activar toques visibles al grabar</string>
+    <string name="priv_immersive">Modo inmersivo auto</string>
+    <string name="priv_immersive_desc">Ocultar barras del sistema al grabar</string>
+    <string name="priv_enhanced_audio">Audio interno mejorado</string>
+    <string name="priv_enhanced_audio_desc">Enrutamiento avanzado mediante Shizuku</string>
+    <string name="priv_fewer_prompts">Menos confirmaciones</string>
+    <string name="priv_fewer_prompts_desc">Iniciar con menos avisos del sistema</string>
+
+    <string name="state_ready">Listo</string>
+    <string name="state_active">Activo</string>
+    <string name="state_needs_shizuku_root">Requiere Shizuku o Root</string>
+    <string name="state_unavailable">No disponible</string>
+    <string name="dhizuku_note">Dhizuku usa su servicio de propietario del dispositivo y permisos existentes. Opciones de shell solo funcionan si fueron concedidas antes por Shizuku o Root.</string>
+
+    <string name="library_empty_title">Sin grabaciones aún</string>
+    <string name="library_empty_desc">Pulsa Iniciar grabación o usa el mosaico de Ajustes rápidos para capturar tu pantalla.</string>
+    <string name="recording_play">Reproducir</string>
+    <string name="recording_share">Compartir</string>
+    <string name="recording_delete">Eliminar</string>
+    <string name="recording_deleted">Grabación eliminada</string>
+
+    <string name="settings_appearance">Apariencia</string>
+    <string name="dynamic_colors">Colores dinámicos</string>
+    <string name="dynamic_colors_desc">Adaptar superficies a tu fondo de pantalla</string>
+    <string name="appearance_style_label">Estilo visual</string>
+    <string name="style_liquid_glass">Liquid Glass</string>
+    <string name="style_midnight_pulse">Azul Profundo</string>
+    <string name="preview_new_layout">Ver vista previa</string>
+    <string name="preview_mode_badge">Vista previa</string>
+    <string name="preview_apply">Aplicar</string>
+    <string name="preview_capture_live">Pantalla en vivo</string>
+    <string name="preview_helper_hint">Elige el audio arriba o toca el botón central para grabar.</string>
+    <string name="language_label">Idioma</string>
+    <string name="language_system">Predeterminado del sistema</string>
+    <string name="permissions_title">Estado de permisos</string>
+    <string name="perm_overlay">Mostrar sobre otras apps</string>
+    <string name="perm_audio">Micrófono</string>
+    <string name="perm_camera">Cámara</string>
+    <string name="perm_notifications">Notificaciones</string>
+    <string name="perm_granted">Concedido</string>
+    <string name="perm_grant">Conceder</string>
+
+    <string name="about_version">Versión</string>
+    <string name="about_engine">Motor de captura</string>
+    <string name="about_engine_desc">MediaProjection nativo + Codificador por hardware</string>
+    <string name="about_licenses">Licencias de código abierto</string>
+    <string name="about_contributors">Colaboradores</string>
+    <string name="about_updates">Actualizaciones y novedades</string>
+    <string name="about_check_updates">Buscar actualizaciones</string>
+    <string name="about_up_to_date">Tienes la última versión (v1.0.0)</string>
+    <string name="settings_about_desc">Rec. Cap v1.0.0 • Licencias y actualizaciones</string>
+    <string name="btn_back">Volver</string>
+    <string name="capture_profile_open_desc">Códec, FPS, bitrate, audio y guardado</string>
+
+    <string name="notif_channel_name">Grabación de pantalla</string>
+    <string name="notif_channel_desc">Controles para captura activa</string>
+    <string name="notif_recording_title">Rec. Cap está grabando</string>
+    <string name="notif_paused_title">Rec. Cap en pausa</string>
+    <string name="notif_tap_to_open">Toca para abrir el estudio</string>
+</resources>

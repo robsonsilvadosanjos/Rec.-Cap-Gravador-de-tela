@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rec. Cap</string>
+    <string name="tile_label">Rec. Cap</string>
+    <string name="nav_studio">工作室</string>
+    <string name="nav_library">录制库</string>
+    <string name="nav_settings">设置</string>
+    <string name="settings_title">设置</string>
+    <string name="nav_about">关于</string>
+
+    <string name="studio_subtitle">高精度屏幕录制</string>
+    <string name="status_idle">准备就绪</string>
+    <string name="status_countdown">%d秒后开始</string>
+    <string name="status_recording">正在录制</string>
+    <string name="status_paused">已暂停</string>
+
+    <string name="btn_start_recording">开始录制</string>
+    <string name="btn_stop_recording">停止</string>
+    <string name="btn_pause">暂停</string>
+    <string name="btn_resume">继续</string>
+    <string name="btn_cancel">取消</string>
+    <string name="btn_mute">静音</string>
+    <string name="btn_unmute">取消静音</string>
+    <string name="btn_draw">画笔</string>
+    <string name="btn_camera">相机</string>
+
+    <string name="quick_config_title">录制配置</string>
+    <string name="video_codec">视频编码</string>
+    <string name="fps_label">帧率 (FPS)</string>
+    <string name="bitrate_label">码率</string>
+    <string name="bitrate_auto">自动</string>
+    <string name="orientation_label">屏幕方向</string>
+    <string name="orientation_auto">自动（连续录制）</string>
+    <string name="orientation_portrait">竖屏</string>
+    <string name="orientation_landscape">横屏</string>
+    <string name="orientation_auto_hint">在同一连续视频中跟随竖屏/横屏旋转，并在需要时以黑边适配初始画幅。</string>
+    <string name="audio_source_label">音频来源</string>
+    <string name="audio_none">静音（无音频）</string>
+    <string name="audio_mic">麦克风</string>
+    <string name="audio_internal">内部音频</string>
+    <string name="audio_both">内部音频 + 麦克风</string>
+    <string name="audio_sample_rate">采样率</string>
+    <string name="audio_bitrate">音频码率</string>
+    <string name="countdown_label">倒计时</string>
+    <string name="countdown_off">关闭</string>
+    <string name="storage_location_label">存储位置</string>
+    <string name="storage_default">Movies / Rec. Cap</string>
+    <string name="storage_choose">选择文件夹</string>
+    <string name="storage_reset">恢复默认</string>
+
+    <string name="floating_controls_title">悬浮控制</string>
+    <string name="floating_enabled">启用悬浮窗控制</string>
+    <string name="floating_style_label">悬浮布局</string>
+    <string name="floating_horizontal">横向条</string>
+    <string name="floating_edge_dock">边缘停靠</string>
+    <string name="floating_edge_dock_desc">松手后自动吸附到屏幕边缘</string>
+    <string name="floating_buttons_title">显示的快捷按钮</string>
+    <string name="floating_btn_pause">暂停 / 继续</string>
+    <string name="floating_btn_mute">静音麦克风</string>
+    <string name="floating_btn_camera">前置画中画</string>
+    <string name="floating_btn_draw">屏幕涂鸦</string>
+    <string name="floating_btn_stop">停止录制</string>
+
+    <string name="drawing_title">屏幕涂鸦</string>
+    <string name="drawing_pen">画笔</string>
+    <string name="drawing_arrow">箭头</string>
+    <string name="drawing_rect">矩形</string>
+    <string name="drawing_circle">圆形</string>
+    <string name="drawing_line">直线</string>
+    <string name="drawing_eraser">橡皮擦</string>
+    <string name="drawing_undo">撤销</string>
+    <string name="drawing_redo">重做</string>
+    <string name="drawing_clear">清空</string>
+    <string name="drawing_color">颜色</string>
+    <string name="drawing_brush_size">笔刷粗细</string>
+    <string name="drawing_touch_through">触摸穿透</string>
+    <string name="drawing_touch_through_on">穿透模式已开启 — 可直接操作底层应用</string>
+    <string name="drawing_close">完成绘制</string>
+
+    <string name="privileged_title">高级录制控制</string>
+    <string name="privileged_backend_label">特权后端</string>
+    <string name="backend_shizuku">Shizuku（默认）</string>
+    <string name="backend_dhizuku">Dhizuku</string>
+    <string name="backend_root">Root</string>
+    <string name="backend_none">标准模式</string>
+    <string name="backend_locked_note">录制期间无法更改已选后端。</string>
+    <string name="backend_fallback_note">若后端不可用或被拒绝，仍可使用常规屏幕录制。视系统与机型而定，Android 仍可能要求截屏确认。</string>
+    <string name="backend_status_available">可用且已授权</string>
+    <string name="backend_status_installed_unauthorized">已安装 — 请授权</string>
+    <string name="backend_status_unavailable">不可用</string>
+    <string name="backend_refresh">刷新状态</string>
+    <string name="backend_grant_all">自动授予权限</string>
+
+    <string name="priv_show_taps">自动显示触摸</string>
+    <string name="priv_show_taps_desc">录制时自动开启显示点按操作</string>
+    <string name="priv_immersive">自动沉浸模式</string>
+    <string name="priv_immersive_desc">隐藏状态栏和导航栏以获得纯净画面</string>
+    <string name="priv_enhanced_audio">Shizuku 增强内录</string>
+    <string name="priv_enhanced_audio_desc">通过 Shizuku 优化内部音频路由</string>
+    <string name="priv_fewer_prompts">减少系统确认步骤</string>
+    <string name="priv_fewer_prompts_desc">预授权权限以减少系统弹窗</string>
+
+    <string name="state_ready">就绪</string>
+    <string name="state_active">已激活</string>
+    <string name="state_needs_shizuku_root">需要 Shizuku 或 Root</string>
+    <string name="state_unavailable">不可用</string>
+    <string name="dhizuku_note">Dhizuku 使用其设备所有者服务及应用已持有的权限。除非此前通过 Shizuku 或 Root 授予，否则仅限 Shell 的选项不可用。</string>
+
+    <string name="library_empty_title">暂无录制视频</string>
+    <string name="library_empty_desc">在工作室点击“开始录制”，或使用快捷设置磁贴录制屏幕。</string>
+    <string name="recording_play">播放</string>
+    <string name="recording_share">分享</string>
+    <string name="recording_delete">删除</string>
+    <string name="recording_deleted">录制已删除</string>
+
+    <string name="settings_appearance">外观</string>
+    <string name="dynamic_colors">动态系统配色</string>
+    <string name="dynamic_colors_desc">根据壁纸色调自动适配界面颜色</string>
+    <string name="appearance_style_label">视觉主题</string>
+    <string name="style_liquid_glass">Liquid Glass</string>
+    <string name="style_midnight_pulse">深邃蓝</string>
+    <string name="preview_new_layout">预览新布局</string>
+    <string name="preview_mode_badge">预览模式</string>
+    <string name="preview_apply">应用</string>
+    <string name="preview_capture_live">实时屏幕</string>
+    <string name="preview_helper_hint">在上方选择音频或点击中心按钮开始录制。</string>
+    <string name="language_label">语言</string>
+    <string name="language_system">跟随系统</string>
+    <string name="permissions_title">权限状态</string>
+    <string name="perm_overlay">悬浮窗权限</string>
+    <string name="perm_audio">麦克风</string>
+    <string name="perm_camera">相机</string>
+    <string name="perm_notifications">通知权限</string>
+    <string name="perm_granted">已授权</string>
+    <string name="perm_grant">去授权</string>
+
+    <string name="about_version">版本</string>
+    <string name="about_engine">录制引擎</string>
+    <string name="about_engine_desc">原生 MediaProjection + 硬件编码器</string>
+    <string name="about_licenses">开源许可</string>
+    <string name="about_contributors">贡献者</string>
+    <string name="about_updates">更新与日志</string>
+    <string name="about_check_updates">检查更新</string>
+    <string name="about_up_to_date">当前已是最新版本 (v1.0.0)</string>
+    <string name="settings_about_desc">Rec. Cap v1.0.0 • 许可与更新</string>
+    <string name="btn_back">返回</string>
+    <string name="capture_profile_open_desc">编码、帧率、码率、音频与存储</string>
+
+    <string name="notif_channel_name">屏幕录制</string>
+    <string name="notif_channel_desc">控制正在进行的屏幕录制</string>
+    <string name="notif_recording_title">Rec. Cap 正在录制</string>
+    <string name="notif_paused_title">Rec. Cap 已暂停</string>
+    <string name="notif_tap_to_open">点击打开工作室</string>
+</resources>

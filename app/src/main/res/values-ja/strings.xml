@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rec. Cap</string>
+    <string name="tile_label">Rec. Cap</string>
+    <string name="nav_studio">スタジオ</string>
+    <string name="nav_library">ライブラリ</string>
+    <string name="nav_settings">設定</string>
+    <string name="settings_title">設定</string>
+    <string name="nav_about">情報</string>
+
+    <string name="studio_subtitle">高精度スクリーン録画</string>
+    <string name="status_idle">録画準備完了</string>
+    <string name="status_countdown">%d秒後に開始</string>
+    <string name="status_recording">録画中</string>
+    <string name="status_paused">一時停止中</string>
+
+    <string name="btn_start_recording">録画開始</string>
+    <string name="btn_stop_recording">停止</string>
+    <string name="btn_pause">一時停止</string>
+    <string name="btn_resume">再開</string>
+    <string name="btn_cancel">キャンセル</string>
+    <string name="btn_mute">ミュート</string>
+    <string name="btn_unmute">ミュート解除</string>
+    <string name="btn_draw">描画</string>
+    <string name="btn_camera">カメラ</string>
+
+    <string name="quick_config_title">キャプチャ設定</string>
+    <string name="video_codec">ビデオコーデック</string>
+    <string name="fps_label">フレームレート</string>
+    <string name="bitrate_label">ビットレート</string>
+    <string name="bitrate_auto">自動</string>
+    <string name="orientation_label">画面の向き</string>
+    <string name="orientation_auto">自動 (連続)</string>
+    <string name="orientation_portrait">縦向き</string>
+    <string name="orientation_landscape">横向き</string>
+    <string name="orientation_auto_hint">縦横の回転を1つの連続動画として記録し、必要に応じて黒帯で開始フレームに収めます。</string>
+    <string name="audio_source_label">音声ソース</string>
+    <string name="audio_none">ミュート (音声なし)</string>
+    <string name="audio_mic">マイク</string>
+    <string name="audio_internal">内部音声</string>
+    <string name="audio_both">内部音声 + マイク</string>
+    <string name="audio_sample_rate">サンプルレート</string>
+    <string name="audio_bitrate">音声ビットレート</string>
+    <string name="countdown_label">カウントダウン</string>
+    <string name="countdown_off">オフ</string>
+    <string name="storage_location_label">保存先</string>
+    <string name="storage_default">Movies / Rec. Cap</string>
+    <string name="storage_choose">フォルダ選択</string>
+    <string name="storage_reset">デフォルトに戻す</string>
+
+    <string name="floating_controls_title">フローティング操作</string>
+    <string name="floating_enabled">フローティング表示を有効化</string>
+    <string name="floating_style_label">レイアウト</string>
+    <string name="floating_horizontal">水平バー</string>
+    <string name="floating_edge_dock">端へドッキング</string>
+    <string name="floating_edge_dock_desc">ハンドルを画面の端に吸着させます</string>
+    <string name="floating_buttons_title">表示するクイックボタン</string>
+    <string name="floating_btn_pause">一時停止 / 再開</string>
+    <string name="floating_btn_mute">マイクミュート</string>
+    <string name="floating_btn_camera">フェイスカメラ PIP</string>
+    <string name="floating_btn_draw">画面描画</string>
+    <string name="floating_btn_stop">録画停止</string>
+
+    <string name="drawing_title">画面描画</string>
+    <string name="drawing_pen">ペン</string>
+    <string name="drawing_arrow">矢印</string>
+    <string name="drawing_rect">四角形</string>
+    <string name="drawing_circle">円</string>
+    <string name="drawing_line">直線</string>
+    <string name="drawing_eraser">消しゴム</string>
+    <string name="drawing_undo">元に戻す</string>
+    <string name="drawing_redo">やり直す</string>
+    <string name="drawing_clear">消去</string>
+    <string name="drawing_color">色</string>
+    <string name="drawing_brush_size">太さ</string>
+    <string name="drawing_touch_through">タッチ透過</string>
+    <string name="drawing_touch_through_on">透過モード有効 — 下のアプリを操作できます</string>
+    <string name="drawing_close">完了</string>
+
+    <string name="privileged_title">高度な録画制御</string>
+    <string name="privileged_backend_label">特権バックエンド</string>
+    <string name="backend_shizuku">Shizuku (デフォルト)</string>
+    <string name="backend_dhizuku">Dhizuku</string>
+    <string name="backend_root">Root</string>
+    <string name="backend_none">標準 (特権なし)</string>
+    <string name="backend_locked_note">録画中はバックエンドを変更できません。</string>
+    <string name="backend_fallback_note">利用不可または拒否された場合でも通常の画面録画は利用可能です。OSや端末により確認ダイアログが表示される場合があります。</string>
+    <string name="backend_status_available">利用可能・許可済み</string>
+    <string name="backend_status_installed_unauthorized">導入済み — 許可が必要</string>
+    <string name="backend_status_unavailable">利用不可</string>
+    <string name="backend_refresh">状態を更新</string>
+    <string name="backend_grant_all">権限を自動付与</string>
+
+    <string name="priv_show_taps">タップ表示を自動有効化</string>
+    <string name="priv_show_taps_desc">録画中にタップ位置を自動で表示します</string>
+    <string name="priv_immersive">没入モードを自動有効化</string>
+    <string name="priv_immersive_desc">システムバーを隠して綺麗に録画します</string>
+    <string name="priv_enhanced_audio">Shizuku 強化内部音声</string>
+    <string name="priv_enhanced_audio_desc">Shizuku経由で内部音声ルーティングを強化</string>
+    <string name="priv_fewer_prompts">確認手順を短縮</string>
+    <string name="priv_fewer_prompts_desc">システムの確認ステップを減らして開始</string>
+
+    <string name="state_ready">準備完了</string>
+    <string name="state_active">有効</string>
+    <string name="state_needs_shizuku_root">Shizuku または Root が必要</string>
+    <string name="state_unavailable">利用不可</string>
+    <string name="dhizuku_note">Dhizuku はデバイスオーナーサービスと既存の権限を使用します。シェル専用オプションは Shizuku または Root で事前付与されていない限り利用できません。</string>
+
+    <string name="library_empty_title">録画はまだありません</string>
+    <string name="library_empty_desc">スタジオから録画を開始するか、クイック設定タイルを使用してください。</string>
+    <string name="recording_play">再生</string>
+    <string name="recording_share">共有</string>
+    <string name="recording_delete">削除</string>
+    <string name="recording_deleted">録画を削除しました</string>
+
+    <string name="settings_appearance">外観</string>
+    <string name="dynamic_colors">ダイナミックカラー</string>
+    <string name="dynamic_colors_desc">壁紙の配色に合わせてテーマを調整</string>
+    <string name="appearance_style_label">外観スタイル</string>
+    <string name="style_liquid_glass">Liquid Glass</string>
+    <string name="style_midnight_pulse">ミッドナイトブルー</string>
+    <string name="preview_new_layout">プレビュー</string>
+    <string name="preview_mode_badge">プレビュー中</string>
+    <string name="preview_apply">適用する</string>
+    <string name="preview_capture_live">ライブ画面</string>
+    <string name="preview_helper_hint">上で音声を選択し、中央のボタンで録画を開始します。</string>
+    <string name="language_label">言語</string>
+    <string name="language_system">システム設定</string>
+    <string name="permissions_title">権限の状態</string>
+    <string name="perm_overlay">他のアプリの上に表示</string>
+    <string name="perm_audio">マイク</string>
+    <string name="perm_camera">カメラ</string>
+    <string name="perm_notifications">通知</string>
+    <string name="perm_granted">許可済み</string>
+    <string name="perm_grant">許可する</string>
+
+    <string name="about_version">バージョン</string>
+    <string name="about_engine">キャプチャエンジン</string>
+    <string name="about_engine_desc">ネイティブ MediaProjection + ハードウェアエンコーダ</string>
+    <string name="about_licenses">オープンソースライセンス</string>
+    <string name="about_contributors">貢献者</string>
+    <string name="about_updates">更新情報と変更履歴</string>
+    <string name="about_check_updates">アップデートを確認</string>
+    <string name="about_up_to_date">最新バージョンです (v1.0.0)</string>
+    <string name="settings_about_desc">Rec. Cap v1.0.0 • ライセンスと更新</string>
+    <string name="btn_back">戻る</string>
+    <string name="capture_profile_open_desc">コーデック、FPS、ビットレート、音声、保存先</string>
+
+    <string name="notif_channel_name">画面録画</string>
+    <string name="notif_channel_desc">実行中の画面録画コントロール</string>
+    <string name="notif_recording_title">Rec. Cap 録画中</string>
+    <string name="notif_paused_title">Rec. Cap 一時停止中</string>
+    <string name="notif_tap_to_open">タップしてスタジオを開く</string>
+</resources>

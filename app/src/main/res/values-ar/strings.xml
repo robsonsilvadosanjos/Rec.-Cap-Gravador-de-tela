@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rec. Cap</string>
+    <string name="tile_label">Rec. Cap</string>
+    <string name="nav_studio">استوديو</string>
+    <string name="nav_library">التسجيلات</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="settings_title">الإعدادات</string>
+    <string name="nav_about">حول</string>
+
+    <string name="studio_subtitle">تسجيل شاشة عالي الدقة</string>
+    <string name="status_idle">جاهز للتسجيل</string>
+    <string name="status_countdown">يبدأ خلال %d ث</string>
+    <string name="status_recording">جاري التسجيل</string>
+    <string name="status_paused">متوقف مؤقتاً</string>
+
+    <string name="btn_start_recording">بدء التسجيل</string>
+    <string name="btn_stop_recording">إيقاف</string>
+    <string name="btn_pause">إيقاف مؤقت</string>
+    <string name="btn_resume">استئناف</string>
+    <string name="btn_cancel">إلغاء</string>
+    <string name="btn_mute">كتم</string>
+    <string name="btn_unmute">إلغاء الكتم</string>
+    <string name="btn_draw">رسم</string>
+    <string name="btn_camera">كاميرا</string>
+
+    <string name="quick_config_title">إعدادات الالتقاط</string>
+    <string name="video_codec">ترميز الفيديو</string>
+    <string name="fps_label">معدل الإطارات</string>
+    <string name="bitrate_label">معدل البت</string>
+    <string name="bitrate_auto">تلقائي</string>
+    <string name="orientation_label">الاتجاه</string>
+    <string name="orientation_auto">تلقائي (متواصل)</string>
+    <string name="orientation_portrait">عمودي</string>
+    <string name="orientation_landscape">أفقي</string>
+    <string name="orientation_auto_hint">يتبع تغيّر الاتجاه العمودي والأفقي في فيديو واحد متواصل مع ملاءمة الإطار بأشرطة سوداء عند الحاجة.</string>
+    <string name="audio_source_label">مصدر الصوت</string>
+    <string name="audio_none">صامت (بدون صوت)</string>
+    <string name="audio_mic">الميكروفون</string>
+    <string name="audio_internal">الصوت الداخلي</string>
+    <string name="audio_both">الداخلي + الميكروفون</string>
+    <string name="audio_sample_rate">معدل العينة</string>
+    <string name="audio_bitrate">معدل بت الصوت</string>
+    <string name="countdown_label">العد التنازلي</string>
+    <string name="countdown_off">إيقاف</string>
+    <string name="storage_location_label">موقع الحفظ</string>
+    <string name="storage_default">Movies / Rec. Cap</string>
+    <string name="storage_choose">اختر مجلداً</string>
+    <string name="storage_reset">استعادة الافتراضي</string>
+
+    <string name="floating_controls_title">عناصر التحكم العائمة</string>
+    <string name="floating_enabled">تفعيل الطبقة العائمة</string>
+    <string name="floating_style_label">تخطيط التحكم</string>
+    <string name="floating_horizontal">أفقي</string>
+    <string name="floating_edge_dock">الإرساء على الحافة</string>
+    <string name="floating_edge_dock_desc">تثبيت المقبض العائم عند حواف الشاشة</string>
+    <string name="floating_buttons_title">الأزرار السريعة الظاهرة</string>
+    <string name="floating_btn_pause">إيقاف مؤقت / استئناف</string>
+    <string name="floating_btn_mute">كتم الميكروفون</string>
+    <string name="floating_btn_camera">كاميرا الوجه</string>
+    <string name="floating_btn_draw">الرسم على الشاشة</string>
+    <string name="floating_btn_stop">إيقاف التسجيل</string>
+
+    <string name="drawing_title">الرسم على الشاشة</string>
+    <string name="drawing_pen">قلم</string>
+    <string name="drawing_arrow">سهم</string>
+    <string name="drawing_rect">مستطيل</string>
+    <string name="drawing_circle">دائرة</string>
+    <string name="drawing_line">خط</string>
+    <string name="drawing_eraser">ممحاة</string>
+    <string name="drawing_undo">تراجع</string>
+    <string name="drawing_redo">إعادة</string>
+    <string name="drawing_clear">مسح</string>
+    <string name="drawing_color">اللون</string>
+    <string name="drawing_brush_size">حجم الفرشاة</string>
+    <string name="drawing_touch_through">تمرير اللمس</string>
+    <string name="drawing_touch_through_on">تمرير اللمس نشط — المس التطبيقات بالأسفل</string>
+    <string name="drawing_close">إنهاء الرسم</string>
+
+    <string name="privileged_title">عناصر تحكم التسجيل المتقدمة</string>
+    <string name="privileged_backend_label">الواجهة المميزة</string>
+    <string name="backend_shizuku">Shizuku (افتراضي)</string>
+    <string name="backend_dhizuku">Dhizuku</string>
+    <string name="backend_root">Root</string>
+    <string name="backend_none">قياسي (بدون واجهة)</string>
+    <string name="backend_locked_note">لا يمكن تغيير الواجهة أثناء التسجيل النشط.</string>
+    <string name="backend_fallback_note">إذا كانت غير متوفرة أو مرفوضة، يظل التسجيل العادي متاحاً. قد يطلب أندرويد تأكيد التقاط الشاشة حسب النظام والجهاز.</string>
+    <string name="backend_status_available">متاح ومصرّح به</string>
+    <string name="backend_status_installed_unauthorized">مثبّت — امنح الإذن</string>
+    <string name="backend_status_unavailable">غير متاح</string>
+    <string name="backend_refresh">تحديث الحالة</string>
+    <string name="backend_grant_all">منح الأذونات تلقائياً</string>
+
+    <string name="priv_show_taps">إظهار اللمسات تلقائياً</string>
+    <string name="priv_show_taps_desc">تفعيل مؤشر اللمس تلقائياً أثناء التسجيل</string>
+    <string name="priv_immersive">الوضع الغامر التلقائي</string>
+    <string name="priv_immersive_desc">إخفاء أشرطة النظام لتسجيلات أنقى</string>
+    <string name="priv_enhanced_audio">توجيه الصوت الداخلي المحسّن</string>
+    <string name="priv_enhanced_audio_desc">تحسين توجيه الصوت الداخلي عبر Shizuku</string>
+    <string name="priv_fewer_prompts">خطوات تأكيد أقل</string>
+    <string name="priv_fewer_prompts_desc">بدء التسجيل بخطوات تأكيد أقل من النظام</string>
+
+    <string name="state_ready">جاهز</string>
+    <string name="state_active">نشط</string>
+    <string name="state_needs_shizuku_root">يتطلب Shizuku أو Root</string>
+    <string name="state_unavailable">غير متاح</string>
+    <string name="dhizuku_note">يستخدم Dhizuku خدمة مالك الجهاز والأذونات الممنوحة للتطبيق مسبقاً. تظل خيارات Shell غير متاحة ما لم تُمنح مسبقاً عبر Shizuku أو Root.</string>
+
+    <string name="library_empty_title">لا توجد تسجيلات بعد</string>
+    <string name="library_empty_desc">اضغط بدء التسجيل في الاستوديو أو استخدم مربع الإعدادات السريعة لالتقاط شاشتك.</string>
+    <string name="recording_play">تشغيل</string>
+    <string name="recording_share">مشاركة</string>
+    <string name="recording_delete">حذف</string>
+    <string name="recording_deleted">تم حذف التسجيل</string>
+
+    <string name="settings_appearance">المظهر</string>
+    <string name="dynamic_colors">ألوان النظام الديناميكية</string>
+    <string name="dynamic_colors_desc">مواءمة الأسطح مع لوحة ألوان الخلفية</string>
+    <string name="appearance_style_label">النمط المرئي</string>
+    <string name="style_liquid_glass">Liquid Glass</string>
+    <string name="style_midnight_pulse">أزرق داكن</string>
+    <string name="preview_new_layout">معاينة التصميم</string>
+    <string name="preview_mode_badge">وضع المعاينة</string>
+    <string name="preview_apply">تطبيق</string>
+    <string name="preview_capture_live">شاشة مباشرة</string>
+    <string name="preview_helper_hint">اختر الصوت أعلاه أو اضغط الزر الأوسط للتسجيل.</string>
+    <string name="language_label">اللغة</string>
+    <string name="language_system">لغة النظام</string>
+    <string name="permissions_title">حالة الأذونات</string>
+    <string name="perm_overlay">العرض فوق التطبيقات الأخرى</string>
+    <string name="perm_audio">الميكروفون</string>
+    <string name="perm_camera">الكاميرا</string>
+    <string name="perm_notifications">الإشعارات</string>
+    <string name="perm_granted">ممنوح</string>
+    <string name="perm_grant">منح</string>
+
+    <string name="about_version">الإصدار</string>
+    <string name="about_engine">محرك الالتقاط</string>
+    <string name="about_engine_desc">MediaProjection الأصلي + مرمّز عتادي</string>
+    <string name="about_licenses">تراخيص المصادر المفتوحة</string>
+    <string name="about_contributors">المساهمون</string>
+    <string name="about_updates">التحديثات وسجل التغييرات</string>
+    <string name="about_check_updates">التحقق من التحديثات</string>
+    <string name="about_up_to_date">أنت تستخدم أحدث إصدار (v1.0.0)</string>
+    <string name="settings_about_desc">Rec. Cap v1.0.0 • التراخيص والتحديثات</string>
+    <string name="btn_back">رجوع</string>
+    <string name="capture_profile_open_desc">الترميز ومعدل الإطارات والصوت والحفظ</string>
+
+    <string name="notif_channel_name">تسجيل الشاشة</string>
+    <string name="notif_channel_desc">عناصر تحكم التقاط الشاشة النشط</string>
+    <string name="notif_recording_title">Rec. Cap يسجّل الآن</string>
+    <string name="notif_paused_title">Rec. Cap متوقف مؤقتاً</string>
+    <string name="notif_tap_to_open">اضغط لفتح الاستوديو</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Rec. Cap",
+  "description": "High-precision Material 3 Expressive screen recorder with floating radial and horizontal controls, live screen drawing, privileged recording modes, and multi-language support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rec. Cap</string>
+    <string name="tile_label">Rec. Cap</string>
+    <string name="nav_studio">Stüdyo</string>
+    <string name="nav_library">Kayıtlar</string>
+    <string name="nav_settings">Ayarlar</string>
+    <string name="settings_title">Ayarlar</string>
+    <string name="nav_about">Hakkında</string>
+
+    <string name="studio_subtitle">Yüksek hassasiyetli ekran kaydı</string>
+    <string name="status_idle">Kayda hazır</string>
+    <string name="status_countdown">%d sn içinde başlıyor</string>
+    <string name="status_recording">Kaydediliyor</string>
+    <string name="status_paused">Duraklatıldı</string>
+
+    <string name="btn_start_recording">Kaydı Başlat</string>
+    <string name="btn_stop_recording">Durdur</string>
+    <string name="btn_pause">Duraklat</string>
+    <string name="btn_resume">Devam Et</string>
+    <string name="btn_cancel">İptal</string>
+    <string name="btn_mute">Sessiz</string>
+    <string name="btn_unmute">Sesi Aç</string>
+    <string name="btn_draw">Çiz</string>
+    <string name="btn_camera">Kamera</string>
+
+    <string name="quick_config_title">Yakalama Profili</string>
+    <string name="video_codec">Video Kodeği</string>
+    <string name="fps_label">Kare Hızı (FPS)</string>
+    <string name="bitrate_label">Bit Hızı</string>
+    <string name="bitrate_auto">Otomatik</string>
+    <string name="orientation_label">Yönlendirme</string>
+    <string name="orientation_auto">Otomatik (Sürekli)</string>
+    <string name="orientation_portrait">Dikey</string>
+    <string name="orientation_landscape">Yatay</string>
+    <string name="orientation_auto_hint">Dikey ve yatay dönüşleri tek sürekli videoda izler, gerektiğinde siyah şeritlerle başlangıç çerçevesine sığdırır.</string>
+    <string name="audio_source_label">Ses Kaynağı</string>
+    <string name="audio_none">Sessiz (Ses Yok)</string>
+    <string name="audio_mic">Mikrofon</string>
+    <string name="audio_internal">Dahili Ses</string>
+    <string name="audio_both">Dahili + Mikrofon</string>
+    <string name="audio_sample_rate">Örnekleme Hızı</string>
+    <string name="audio_bitrate">Ses Bit Hızı</string>
+    <string name="countdown_label">Geri Sayım</string>
+    <string name="countdown_off">Kapalı</string>
+    <string name="storage_location_label">Kayıt Konumu</string>
+    <string name="storage_default">Movies / Rec. Cap</string>
+    <string name="storage_choose">Klasör Seç</string>
+    <string name="storage_reset">Varsayılana Dön</string>
+
+    <string name="floating_controls_title">Kayan Kontroller</string>
+    <string name="floating_enabled">Kayan Katmanı Etkinleştir</string>
+    <string name="floating_style_label">Katman Düzeni</string>
+    <string name="floating_horizontal">Yatay</string>
+    <string name="floating_edge_dock">Kenara Sabitleme</string>
+    <string name="floating_edge_dock_desc">Kayan tutamacı ekran kenarlarına yasla</string>
+    <string name="floating_buttons_title">Görünür Hızlı Düğmeler</string>
+    <string name="floating_btn_pause">Duraklat / Devam Et</string>
+    <string name="floating_btn_mute">Mikrofonu Sessize Al</string>
+    <string name="floating_btn_camera">Kamera PIP</string>
+    <string name="floating_btn_draw">Ekrana Çizim</string>
+    <string name="floating_btn_stop">Kaydı Durdur</string>
+
+    <string name="drawing_title">Ekrana Çizim</string>
+    <string name="drawing_pen">Kalem</string>
+    <string name="drawing_arrow">Ok</string>
+    <string name="drawing_rect">Dikdörtgen</string>
+    <string name="drawing_circle">Daire</string>
+    <string name="drawing_line">Çizgi</string>
+    <string name="drawing_eraser">Silgi</string>
+    <string name="drawing_undo">Geri Al</string>
+    <string name="drawing_redo">Yinele</string>
+    <string name="drawing_clear">Temizle</string>
+    <string name="drawing_color">Renk</string>
+    <string name="drawing_brush_size">Fırça Boyutu</string>
+    <string name="drawing_touch_through">Dokunma Geçişi</string>
+    <string name="drawing_touch_through_on">Dokunma geçişi açık — alttaki uygulamaları kullanın</string>
+    <string name="drawing_close">Çizimi Bitir</string>
+
+    <string name="privileged_title">Gelişmiş Kayıt Kontrolleri</string>
+    <string name="privileged_backend_label">Ayrıcalıklı Arka Uç</string>
+    <string name="backend_shizuku">Shizuku (Varsayılan)</string>
+    <string name="backend_dhizuku">Dhizuku</string>
+    <string name="backend_root">Root</string>
+    <string name="backend_none">Standart</string>
+    <string name="backend_locked_note">Kayıt sırasında seçili arka uç değiştirilemez.</string>
+    <string name="backend_fallback_note">Kullanılamaz veya reddedilirse normal ekran kaydı kullanılabilir kalır. Android sistem ve cihaza göre onay isteyebilir.</string>
+    <string name="backend_status_available">Kullanılabilir ve Yetkili</string>
+    <string name="backend_status_installed_unauthorized">Yüklü — Erişim Ver</string>
+    <string name="backend_status_unavailable">Kullanılamıyor</string>
+    <string name="backend_refresh">Durumu Yenile</string>
+    <string name="backend_grant_all">İzinleri Otomatik Ver</string>
+
+    <string name="priv_show_taps">Dokunuşları Göster</string>
+    <string name="priv_show_taps_desc">Kayıt sırasında dokunma göstergesini aç</string>
+    <string name="priv_immersive">Tam Ekran Modu</string>
+    <string name="priv_immersive_desc">Temiz kayıt için sistem çubuklarını gizle</string>
+    <string name="priv_enhanced_audio">Gelişmiş Dahili Ses</string>
+    <string name="priv_enhanced_audio_desc">Shizuku üzerinden gelişmiş dahili ses yönlendirmesi</string>
+    <string name="priv_fewer_prompts">Daha Az Onay Adımı</string>
+    <string name="priv_fewer_prompts_desc">Daha az sistem onayıyla kaydı başlat</string>
+
+    <string name="state_ready">Hazır</string>
+    <string name="state_active">Etkin</string>
+    <string name="state_needs_shizuku_root">Shizuku veya Root Gerekir</string>
+    <string name="state_unavailable">Kullanılamıyor</string>
+    <string name="dhizuku_note">Dhizuku cihaz sahibi hizmetini ve mevcut izinleri kullanır. Kabuk seçenekleri daha önce Shizuku veya Root ile verilmediyse kullanılamaz.</string>
+
+    <string name="library_empty_title">Henüz Kayıt Yok</string>
+    <string name="library_empty_desc">Ekranınızı yakalamak için Stüdyo\'da Kaydı Başlat\'a dokunun veya Hızlı Ayarlar kutucuğunu kullanın.</string>
+    <string name="recording_play">Oynat</string>
+    <string name="recording_share">Paylaş</string>
+    <string name="recording_delete">Sil</string>
+    <string name="recording_deleted">Kayıt silindi</string>
+
+    <string name="settings_appearance">Görünüm</string>
+    <string name="dynamic_colors">Dinamik Sistem Renkleri</string>
+    <string name="dynamic_colors_desc">Yüzeyleri duvar kağıdı paletinize uyarlayın</string>
+    <string name="appearance_style_label">Görünüm Stili</string>
+    <string name="style_liquid_glass">Liquid Glass</string>
+    <string name="style_midnight_pulse">Gece Mavisi</string>
+    <string name="preview_new_layout">Tasarımı Önizle</string>
+    <string name="preview_mode_badge">Önizleme Modu</string>
+    <string name="preview_apply">Uygula</string>
+    <string name="preview_capture_live">Canlı ekran</string>
+    <string name="preview_helper_hint">Yukarıdan sesi seçin veya kaydetmek için orta düğmeye dokunun.</string>
+    <string name="language_label">Dil</string>
+    <string name="language_system">Sistem Varsayılanı</string>
+    <string name="permissions_title">İzin Durumu</string>
+    <string name="perm_overlay">Diğer Uygulamaların Üzerinde Göster</string>
+    <string name="perm_audio">Mikrofon</string>
+    <string name="perm_camera">Kamera</string>
+    <string name="perm_notifications">Bildirimler</string>
+    <string name="perm_granted">Verildi</string>
+    <string name="perm_grant">Ver</string>
+
+    <string name="about_version">Sürüm</string>
+    <string name="about_engine">Yakalama Motoru</string>
+    <string name="about_engine_desc">Yerel MediaProjection + Donanım Kodlayıcı</string>
+    <string name="about_licenses">Açık Kaynak Lisansları</string>
+    <string name="about_contributors">Katkıda Bulunanlar</string>
+    <string name="about_updates">Güncellemeler ve Değişiklikler</string>
+    <string name="about_check_updates">Güncellemeleri Denetle</string>
+    <string name="about_up_to_date">En güncel sürümdesiniz (v1.0.0)</string>
+    <string name="settings_about_desc">Rec. Cap v1.0.0 • Lisanslar ve güncellemeler</string>
+    <string name="btn_back">Geri</string>
+    <string name="capture_profile_open_desc">Kodek, FPS, bit hızı, ses ve depolama</string>
+
+    <string name="notif_channel_name">Ekran Kaydı</string>
+    <string name="notif_channel_desc">Etkin ekran yakalama kontrolleri</string>
+    <string name="notif_recording_title">Rec. Cap kaydediyor</string>
+    <string name="notif_paused_title">Rec. Cap duraklatıldı</string>
+    <string name="notif_tap_to_open">Stüdyoyu açmak için dokunun</string>
+</resources>
