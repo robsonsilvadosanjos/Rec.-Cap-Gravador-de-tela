@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "Rec. Cap"
+rootProject.name = "Rec. Cap - Gravador de Tela"
 
 include(":app")

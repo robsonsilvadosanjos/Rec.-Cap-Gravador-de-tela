@@ -6,7 +6,6 @@ import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import com.example.locale.LocaleHelper
 import com.example.model.AppLanguage
-import com.example.model.AppVisualStyle
 import com.example.model.AudioSourceOption
 import com.example.model.FloatingStyle
 import com.example.model.PrivilegedBackend
@@ -149,7 +148,6 @@ class RecCapViewModel(application: Application) : AndroidViewModel(application) 
   fun setEnhancedInternalAudio(enabled: Boolean) = update { it.copy(enhancedInternalAudio = enabled) }
   fun setFewerConfirmationSteps(enabled: Boolean) = update { it.copy(fewerConfirmationSteps = enabled) }
   fun setDynamicColors(enabled: Boolean) = update { it.copy(dynamicColors = enabled) }
-  fun setVisualStyle(style: AppVisualStyle) = update { it.copy(visualStyle = style) }
 
   fun setLanguage(language: AppLanguage, onLocaleChanged: () -> Unit) {
     viewModelScope.launch {

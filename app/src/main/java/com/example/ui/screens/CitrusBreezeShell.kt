@@ -7,14 +7,11 @@ import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
-import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
@@ -34,11 +31,7 @@ import androidx.compose.material.icons.outlined.Settings
 import androidx.compose.material.icons.outlined.StopCircle
 import androidx.compose.material.icons.outlined.Tune
 import androidx.compose.material.icons.outlined.VideoCall
-import androidx.compose.material.icons.rounded.Menu
 import androidx.compose.material.icons.rounded.VideoLibrary
-import androidx.compose.material.icons.rounded.Visibility
-import androidx.compose.material3.DropdownMenu
-import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -48,12 +41,7 @@ import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
@@ -66,13 +54,11 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
-import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.R
 import com.example.RecCapTab
 import com.example.model.AppLanguage
-import com.example.model.AppVisualStyle
 import com.example.model.AudioSourceOption
 import com.example.model.FloatingStyle
 import com.example.model.PrivilegedBackend
@@ -97,7 +83,6 @@ import com.example.ui.theme.CitrusOrangePrimary
 import com.example.ui.theme.CitrusOrangeSurface
 import com.example.ui.theme.CitrusTextPrimary
 import com.example.ui.theme.CitrusTextSecondary
-import com.example.ui.theme.RecCapTheme
 
 @Composable
 fun CitrusBreezeShell(
@@ -112,7 +97,6 @@ fun CitrusBreezeShell(
   onSelectTab: (RecCapTab) -> Unit,
   onBackFromAbout: () -> Unit,
   onOpenAbout: () -> Unit,
-  onOpenMidnightPreview: () -> Unit,
   onStartRecording: () -> Unit,
   onStopRecording: () -> Unit,
   onToggleDraw: () -> Unit,
@@ -147,7 +131,6 @@ fun CitrusBreezeShell(
   onSetEnhancedAudio: (Boolean) -> Unit,
   onSetFewerConfirmations: (Boolean) -> Unit,
   onSetDynamicColors: (Boolean) -> Unit,
-  onSetVisualStyle: (AppVisualStyle) -> Unit,
   onSelectLanguage: (AppLanguage) -> Unit,
   onRequestOverlayPerm: () -> Unit,
   onRequestAudioPerm: () -> Unit,
@@ -175,7 +158,6 @@ fun CitrusBreezeShell(
           CitrusHeaderPill(
             selectedTab = selectedTab,
             showAboutInSettings = showAboutInSettings,
-            onSelectTab = onSelectTab,
             onBack = {
               when {
                 selectedTab == RecCapTab.SETTINGS && showAboutInSettings -> onBackFromAbout()
@@ -267,9 +249,6 @@ fun CitrusBreezeShell(
                   onSetEnhancedAudio = onSetEnhancedAudio,
                   onSetFewerConfirmations = onSetFewerConfirmations,
                   onSetDynamicColors = onSetDynamicColors,
-                  onSetVisualStyle = onSetVisualStyle,
-                  onOpenThemePreview = onOpenMidnightPreview,
-                  onOpenCitrusPreview = {},
                   onSelectLanguage = onSelectLanguage,
                   onRequestOverlayPerm = onRequestOverlayPerm,
                   onRequestAudioPerm = onRequestAudioPerm,
@@ -343,11 +322,8 @@ private fun CitrusPastelMeshBackdrop() {
 private fun CitrusHeaderPill(
   selectedTab: RecCapTab,
   showAboutInSettings: Boolean,
-  onSelectTab: (RecCapTab) -> Unit,
   onBack: () -> Unit,
 ) {
-  var menuExpanded by remember { mutableStateOf(false) }
-
   Surface(
     shape = CircleShape,
     color = CitrusGlassWhite,
@@ -355,7 +331,13 @@ private fun CitrusHeaderPill(
     modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 6.dp),
   ) {
     Row(
-      modifier = Modifier.fillMaxWidth().padding(horizontal = 8.dp, vertical = 4.dp),
+      modifier =
+        Modifier
+          .fillMaxWidth()
+          .padding(
+            horizontal = if (selectedTab != RecCapTab.STUDIO) 8.dp else 18.dp,
+            vertical = if (selectedTab != RecCapTab.STUDIO) 4.dp else 12.dp,
+          ),
       verticalAlignment = Alignment.CenterVertically,
     ) {
       if (selectedTab != RecCapTab.STUDIO) {
@@ -369,55 +351,8 @@ private fun CitrusHeaderPill(
             tint = CitrusGreenPrimary,
           )
         }
-      } else {
-        Box {
-          IconButton(
-            onClick = { menuExpanded = true },
-            modifier = Modifier.testTag("citrus_menu_btn"),
-          ) {
-            Icon(
-              imageVector = Icons.Rounded.Menu,
-              contentDescription = stringResource(R.string.nav_settings),
-              tint = CitrusGreenPrimary,
-            )
-          }
-          DropdownMenu(
-            expanded = menuExpanded,
-            onDismissRequest = { menuExpanded = false },
-          ) {
-            DropdownMenuItem(
-              text = { Text(stringResource(R.string.nav_studio)) },
-              onClick = {
-                menuExpanded = false
-                onSelectTab(RecCapTab.STUDIO)
-              },
-            )
-            DropdownMenuItem(
-              text = { Text(stringResource(R.string.quick_config_title)) },
-              onClick = {
-                menuExpanded = false
-                onSelectTab(RecCapTab.CAPTURE_PROFILE)
-              },
-            )
-            DropdownMenuItem(
-              text = { Text(stringResource(R.string.nav_library)) },
-              onClick = {
-                menuExpanded = false
-                onSelectTab(RecCapTab.LIBRARY)
-              },
-            )
-            DropdownMenuItem(
-              text = { Text(stringResource(R.string.settings_title)) },
-              onClick = {
-                menuExpanded = false
-                onSelectTab(RecCapTab.SETTINGS)
-              },
-            )
-          }
-        }
+        Spacer(Modifier.width(4.dp))
       }
-
-      Spacer(Modifier.width(4.dp))
       Icon(
         imageVector = Icons.Outlined.VideoCall,
         contentDescription = null,
@@ -470,7 +405,7 @@ private fun CitrusHomeContent(
   LazyColumn(
     modifier = Modifier.fillMaxSize(),
     contentPadding = PaddingValues(horizontal = 20.dp, vertical = 12.dp),
-    verticalArrangement = Arrangement.spacedBy(14.dp),
+    verticalArrangement = Arrangement.spacedBy(12.dp),
   ) {
     item {
       Text(
@@ -510,18 +445,6 @@ private fun CitrusHomeContent(
 
     item {
       CitrusOperationCard(
-        icon = Icons.Outlined.Tune,
-        label = stringResource(R.string.preview_citrus_op_profile),
-        accentColor = CitrusOrangePrimary,
-        surfaceColor = CitrusOrangeSurface,
-        borderColor = CitrusOrangeBorder,
-        testTag = "citrus_op_profile",
-        onClick = onOpenCaptureProfile,
-      )
-    }
-
-    item {
-      CitrusOperationCard(
         icon = Icons.Outlined.Brush,
         label = stringResource(R.string.preview_citrus_op_floating),
         accentColor = CitrusOrangePrimary,
@@ -533,92 +456,49 @@ private fun CitrusHomeContent(
     }
 
     item {
-      Row(
-        modifier = Modifier.fillMaxWidth().height(IntrinsicSize.Max).padding(top = 4.dp),
-        horizontalArrangement = Arrangement.spacedBy(12.dp),
-      ) {
-        Surface(
-          shape = RoundedCornerShape(18.dp),
-          color = CitrusOrangeSurface,
-          border = BorderStroke(1.dp, CitrusOrangeBorder),
-          onClick = onOpenLibrary,
-          modifier = Modifier.weight(1f).fillMaxHeight().heightIn(min = 54.dp).testTag("citrus_chip_library"),
-        ) {
-          Row(
-            modifier = Modifier.fillMaxSize().padding(horizontal = 12.dp, vertical = 12.dp),
-            verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.Center,
-          ) {
-            Icon(
-              imageVector = Icons.Outlined.PhotoLibrary,
-              contentDescription = null,
-              tint = CitrusOrangePrimary,
-              modifier = Modifier.size(18.dp),
-            )
-            Spacer(Modifier.width(8.dp))
-            Text(
-              text = stringResource(R.string.preview_citrus_chip_library, recordings.size),
-              style = MaterialTheme.typography.labelLarge,
-              color = CitrusOrangePrimary,
-              maxLines = 1,
-              overflow = TextOverflow.Ellipsis,
-            )
-          }
-        }
-
-        Surface(
-          shape = RoundedCornerShape(18.dp),
-          color = CitrusGreenSurface,
-          border = BorderStroke(1.dp, CitrusGreenBorder),
-          onClick = onOpenCaptureProfile,
-          modifier = Modifier.weight(1f).fillMaxHeight().heightIn(min = 54.dp).testTag("citrus_chip_specs"),
-        ) {
-          Row(
-            modifier = Modifier.fillMaxSize().padding(horizontal = 12.dp, vertical = 12.dp),
-            verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.Center,
-          ) {
-            Text(
-              text = stringResource(R.string.preview_citrus_chip_specs, config.fps, config.videoCodec.name),
-              style = MaterialTheme.typography.labelLarge,
-              color = CitrusGreenPrimary,
-              maxLines = 1,
-              overflow = TextOverflow.Ellipsis,
-            )
-          }
-        }
-      }
+      CitrusOperationCard(
+        icon = Icons.Outlined.PhotoLibrary,
+        label = stringResource(R.string.preview_citrus_chip_library, recordings.size),
+        accentColor = CitrusGreenPrimary,
+        surfaceColor = CitrusGreenSurface,
+        borderColor = CitrusGreenBorder,
+        testTag = "citrus_op_library",
+        onClick = onOpenLibrary,
+      )
     }
 
     item {
-      Row(
-        modifier = Modifier.fillMaxWidth().padding(top = 8.dp),
-        verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.SpaceBetween,
-      ) {
-        Text(
-          text = stringResource(R.string.preview_citrus_recent_title),
-          style = MaterialTheme.typography.titleMedium,
-          color = CitrusTextPrimary,
-        )
-        TextButton(
-          onClick = onOpenSettings,
-          modifier = Modifier.testTag("citrus_recent_settings_btn"),
-        ) {
-          Icon(
-            imageVector = Icons.Outlined.Settings,
-            contentDescription = null,
-            tint = CitrusGreenPrimary,
-            modifier = Modifier.size(18.dp),
-          )
-          Spacer(Modifier.width(6.dp))
-          Text(
-            text = stringResource(R.string.preview_citrus_open_settings),
-            style = MaterialTheme.typography.labelLarge,
-            color = CitrusGreenPrimary,
-          )
-        }
-      }
+      CitrusOperationCard(
+        icon = Icons.Outlined.Tune,
+        label = stringResource(R.string.quick_config_title),
+        subtitle = stringResource(R.string.preview_citrus_chip_specs, config.fps, config.videoCodec.name),
+        accentColor = CitrusOrangePrimary,
+        surfaceColor = CitrusOrangeSurface,
+        borderColor = CitrusOrangeBorder,
+        testTag = "citrus_op_profile",
+        onClick = onOpenCaptureProfile,
+      )
+    }
+
+    item {
+      CitrusOperationCard(
+        icon = Icons.Outlined.Settings,
+        label = stringResource(R.string.preview_citrus_open_settings),
+        accentColor = CitrusGreenPrimary,
+        surfaceColor = CitrusGreenSurface,
+        borderColor = CitrusGreenBorder,
+        testTag = "citrus_op_settings",
+        onClick = onOpenSettings,
+      )
+    }
+
+    item {
+      Text(
+        text = stringResource(R.string.preview_citrus_recent_title),
+        style = MaterialTheme.typography.titleMedium,
+        color = CitrusTextPrimary,
+        modifier = Modifier.padding(top = 8.dp),
+      )
     }
 
     item {
@@ -699,6 +579,7 @@ private fun CitrusOperationCard(
   surfaceColor: Color,
   borderColor: Color,
   testTag: String,
+  subtitle: String? = null,
   onClick: () -> Unit,
 ) {
   Surface(
@@ -719,16 +600,29 @@ private fun CitrusOperationCard(
         tint = accentColor,
         modifier = Modifier.size(42.dp),
       )
-      Text(
-        text = label,
-        style = MaterialTheme.typography.titleMedium,
-        fontSize = 18.sp,
-        fontWeight = FontWeight.Normal,
-        color = accentColor,
+      Column(
         modifier = Modifier.weight(1f),
-        maxLines = 2,
-        overflow = TextOverflow.Ellipsis,
-      )
+        verticalArrangement = Arrangement.spacedBy(2.dp),
+      ) {
+        Text(
+          text = label,
+          style = MaterialTheme.typography.titleMedium,
+          fontSize = 18.sp,
+          fontWeight = FontWeight.Normal,
+          color = accentColor,
+          maxLines = 2,
+          overflow = TextOverflow.Ellipsis,
+        )
+        if (!subtitle.isNullOrBlank()) {
+          Text(
+            text = subtitle,
+            style = MaterialTheme.typography.bodyMedium,
+            color = accentColor.copy(alpha = 0.85f),
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis,
+          )
+        }
+      }
     }
   }
 }

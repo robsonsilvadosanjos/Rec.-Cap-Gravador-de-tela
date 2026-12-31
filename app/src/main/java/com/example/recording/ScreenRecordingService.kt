@@ -140,7 +140,7 @@ class ScreenRecordingService : Service() {
       val projection = projManager.getMediaProjection(resultCode, resultData)
       if (projection == null) {
         controller.updateSession {
-          it.copy(phase = RecordingPhase.IDLE, errorMessage = "MediaProjection unavailable")
+          it.copy(phase = RecordingPhase.IDLE, errorMessage = getString(R.string.error_projection_unavailable))
         }
         stopForeground(STOP_FOREGROUND_REMOVE)
         stopSelf()

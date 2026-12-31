@@ -9,7 +9,6 @@ import androidx.datastore.preferences.core.intPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
 import com.example.model.AppLanguage
-import com.example.model.AppVisualStyle
 import com.example.model.AudioSourceOption
 import com.example.model.FloatingStyle
 import com.example.model.PrivilegedBackend
@@ -49,7 +48,6 @@ class SettingsRepository(private val context: Context) {
     val ENHANCED_INTERNAL_AUDIO = booleanPreferencesKey("enhanced_internal_audio")
     val FEWER_CONFIRMATION_STEPS = booleanPreferencesKey("fewer_confirmation_steps")
     val DYNAMIC_COLORS = booleanPreferencesKey("use_system_dynamic_colors_v2")
-    val VISUAL_STYLE = stringPreferencesKey("app_visual_style_v2")
     val LANGUAGE_TAG = stringPreferencesKey("language_tag")
   }
 
@@ -87,9 +85,6 @@ class SettingsRepository(private val context: Context) {
         enhancedInternalAudio = prefs[Keys.ENHANCED_INTERNAL_AUDIO] ?: true,
         fewerConfirmationSteps = prefs[Keys.FEWER_CONFIRMATION_STEPS] ?: true,
         dynamicColors = prefs[Keys.DYNAMIC_COLORS] ?: false,
-        visualStyle = prefs[Keys.VISUAL_STYLE]?.let {
-          runCatching { AppVisualStyle.valueOf(it) }.getOrNull()
-        } ?: AppVisualStyle.MIDNIGHT_PULSE,
         language = prefs[Keys.LANGUAGE_TAG]?.let { tag ->
           AppLanguage.entries.firstOrNull { it.tag == tag }
         } ?: AppLanguage.SYSTEM,
@@ -131,9 +126,6 @@ class SettingsRepository(private val context: Context) {
           enhancedInternalAudio = prefs[Keys.ENHANCED_INTERNAL_AUDIO] ?: true,
           fewerConfirmationSteps = prefs[Keys.FEWER_CONFIRMATION_STEPS] ?: true,
           dynamicColors = prefs[Keys.DYNAMIC_COLORS] ?: false,
-          visualStyle = prefs[Keys.VISUAL_STYLE]?.let {
-            runCatching { AppVisualStyle.valueOf(it) }.getOrNull()
-          } ?: AppVisualStyle.MIDNIGHT_PULSE,
           language = prefs[Keys.LANGUAGE_TAG]?.let { tag ->
             AppLanguage.entries.firstOrNull { it.tag == tag }
           } ?: AppLanguage.SYSTEM,
@@ -172,7 +164,6 @@ class SettingsRepository(private val context: Context) {
       prefs[Keys.ENHANCED_INTERNAL_AUDIO] = next.enhancedInternalAudio
       prefs[Keys.FEWER_CONFIRMATION_STEPS] = next.fewerConfirmationSteps
       prefs[Keys.DYNAMIC_COLORS] = next.dynamicColors
-      prefs[Keys.VISUAL_STYLE] = next.visualStyle.name
       prefs[Keys.LANGUAGE_TAG] = next.language.tag
     }
   }

@@ -27,7 +27,6 @@ import androidx.compose.material.icons.rounded.Palette
 import androidx.compose.material.icons.rounded.PictureInPictureAlt
 import androidx.compose.material.icons.rounded.Refresh
 import androidx.compose.material.icons.rounded.Security
-import androidx.compose.material.icons.rounded.Visibility
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.FilterChip
@@ -58,7 +57,6 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.example.R
 import com.example.model.AppLanguage
-import com.example.model.AppVisualStyle
 import com.example.model.FloatingStyle
 import com.example.model.PrivilegedBackend
 import com.example.model.RecCapConfig
@@ -92,9 +90,6 @@ fun SettingsScreen(
   onSetEnhancedAudio: (Boolean) -> Unit,
   onSetFewerConfirmations: (Boolean) -> Unit,
   onSetDynamicColors: (Boolean) -> Unit,
-  onSetVisualStyle: (AppVisualStyle) -> Unit,
-  onOpenThemePreview: () -> Unit,
-  onOpenCitrusPreview: () -> Unit,
   onSelectLanguage: (AppLanguage) -> Unit,
   onRequestOverlayPerm: () -> Unit,
   onRequestAudioPerm: () -> Unit,
@@ -343,41 +338,6 @@ fun SettingsScreen(
             iconColor = MaterialTheme.colorScheme.onPrimaryContainer,
             title = stringResource(R.string.settings_appearance),
           )
-          Text(stringResource(R.string.appearance_style_label), style = MaterialTheme.typography.titleSmall)
-          FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-            FilterChip(
-              selected = config.visualStyle == AppVisualStyle.LIQUID_GLASS,
-              onClick = { onSetVisualStyle(AppVisualStyle.LIQUID_GLASS) },
-              modifier = Modifier.testTag("style_chip_liquid_glass"),
-              label = { Text(stringResource(R.string.style_liquid_glass)) },
-            )
-            FilterChip(
-              selected = config.visualStyle == AppVisualStyle.MIDNIGHT_PULSE,
-              onClick = { onSetVisualStyle(AppVisualStyle.MIDNIGHT_PULSE) },
-              modifier = Modifier.testTag("style_chip_midnight_pulse"),
-              label = { Text(stringResource(R.string.style_midnight_pulse)) },
-            )
-            OutlinedButton(
-              onClick = onOpenCitrusPreview,
-              shape = RoundedCornerShape(12.dp),
-              modifier = Modifier.testTag("settings_open_preview_btn"),
-            ) {
-              Icon(Icons.Rounded.Visibility, contentDescription = null, modifier = Modifier.size(18.dp))
-              Spacer(Modifier.width(6.dp))
-              Text(stringResource(R.string.preview_citrus_button))
-            }
-            if (config.visualStyle != AppVisualStyle.MIDNIGHT_PULSE) {
-              OutlinedButton(
-                onClick = onOpenThemePreview,
-                shape = RoundedCornerShape(12.dp),
-                modifier = Modifier.testTag("settings_open_midnight_preview_btn"),
-              ) {
-                Icon(Icons.Rounded.Visibility, contentDescription = null, modifier = Modifier.size(18.dp))
-                Spacer(Modifier.width(6.dp))
-                Text(stringResource(R.string.preview_new_layout))
-              }
-            }
-          }
           ToggleRow(
             title = stringResource(R.string.dynamic_colors),
             subtitle = stringResource(R.string.dynamic_colors_desc),

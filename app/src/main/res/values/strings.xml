@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Rec. Cap</string>
+    <string name="app_name">Rec. Cap - Gravador de Tela</string>
     <string name="tile_label">Rec. Cap</string>
     <string name="nav_studio">Studio</string>
     <string name="nav_library">Library</string>
@@ -119,6 +119,7 @@
     <string name="appearance_style_label">Visual Theme</string>
     <string name="style_liquid_glass">Liquid Glass</string>
     <string name="style_midnight_pulse">Midnight Blue</string>
+    <string name="style_citrus_breeze">Citrus Breeze</string>
     <string name="preview_new_layout">Preview New Layout</string>
     <string name="preview_citrus_button">Test Preview (Citrus)</string>
     <string name="preview_citrus_badge">Preview Only (Not Applied)</string>
@@ -128,7 +129,7 @@
     <string name="preview_citrus_op_audio">audio source: %s</string>
     <string name="preview_citrus_op_profile">capture profile</string>
     <string name="preview_citrus_op_floating">floating &amp; drawing tools</string>
-    <string name="preview_citrus_chip_library">Videos (%d)</string>
+    <string name="preview_citrus_chip_library">Recordings (%d)</string>
     <string name="preview_citrus_chip_specs">%1$d FPS • %2$s</string>
     <string name="preview_citrus_recent_title">Recent activity</string>
     <string name="preview_citrus_open_settings">Settings</string>
@@ -153,6 +154,7 @@
     <string name="about_engine_desc">Native MediaProjection + Hardware Surface Encoder</string>
     <string name="about_licenses">Open Source Licenses</string>
     <string name="about_contributors">Contributors</string>
+    <string name="about_contributors_desc">Rec. Cap Engineering &amp; Community Translators (12 Languages)</string>
     <string name="about_updates">Updates &amp; Changelog</string>
     <string name="about_check_updates">Check for Updates</string>
     <string name="about_up_to_date">You are on the latest release (v1.0.0)</string>
@@ -165,4 +167,5 @@
     <string name="notif_recording_title">Rec. Cap is recording</string>
     <string name="notif_paused_title">Rec. Cap is paused</string>
     <string name="notif_tap_to_open">Tap to open studio</string>
+    <string name="error_projection_unavailable">MediaProjection unavailable</string>
 </resources>

@@ -47,7 +47,7 @@ enum class AppLanguage(val tag: String, val nativeName: String) {
   FRENCH("fr", "Français"),
   GERMAN("de", "Deutsch"),
   JAPANESE("ja", "日本語"),
-  PORTUGUESE_BR("pt-BR", "Português (pt-br)"),
+  PORTUGUESE_BR("pt-BR", "Português (Brasil)"),
   RUSSIAN("ru", "Русский"),
   TURKISH("tr", "Türkçe"),
   HINDI("hi", "हिन्दी"),
@@ -61,12 +61,6 @@ enum class DrawingTool {
   CIRCLE,
   LINE,
   ERASER,
-}
-
-enum class AppVisualStyle {
-  LIQUID_GLASS,
-  MIDNIGHT_PULSE,
-  CITRUS_BREEZE,
 }
 
 data class RecCapConfig(
@@ -95,7 +89,6 @@ data class RecCapConfig(
   val enhancedInternalAudio: Boolean = true,
   val fewerConfirmationSteps: Boolean = true,
   val dynamicColors: Boolean = false,
-  val visualStyle: AppVisualStyle = AppVisualStyle.CITRUS_BREEZE,
   val language: AppLanguage = AppLanguage.SYSTEM,
 ) {
   fun resolvedVideoBitrateBps(width: Int, height: Int): Int {

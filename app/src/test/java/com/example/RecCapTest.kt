@@ -21,7 +21,7 @@ class RecCapTest {
   @Test
   fun `app name and all 12 languages are configured`() {
     val context = ApplicationProvider.getApplicationContext<Context>()
-    assertEquals("Rec. Cap", context.getString(R.string.app_name))
+    assertEquals("Rec. Cap - Gravador de Tela", context.getString(R.string.app_name))
     assertEquals(13, AppLanguage.entries.size) // System + 12 languages
   }
 

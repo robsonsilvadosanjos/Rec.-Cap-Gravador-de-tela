@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Rec. Cap</string>
+    <string name="app_name">Rec. Cap - Gravador de Tela</string>
     <string name="tile_label">Rec. Cap</string>
     <string name="nav_studio">Estúdio</string>
     <string name="nav_library">Gravações</string>
@@ -28,9 +28,9 @@
     <string name="video_codec">Codec de vídeo</string>
     <string name="fps_label">Taxa de quadros (FPS)</string>
     <string name="bitrate_label">Taxa de bits</string>
-    <string name="bitrate_auto">Automático</string>
+    <string name="bitrate_auto">Automática</string>
     <string name="orientation_label">Orientação</string>
-    <string name="orientation_auto">Auto (Contínuo)</string>
+    <string name="orientation_auto">Auto (Contínua)</string>
     <string name="orientation_portrait">Retrato</string>
     <string name="orientation_landscape">Paisagem</string>
     <string name="orientation_auto_hint">Acompanha mudanças entre retrato e paisagem em um vídeo contínuo, ajustando no quadro inicial com barras pretas quando necessário.</string>
@@ -40,7 +40,7 @@
     <string name="audio_internal">Áudio interno</string>
     <string name="audio_both">Interno + Microfone</string>
     <string name="audio_sample_rate">Taxa de amostragem</string>
-    <string name="audio_bitrate">Bitrate de áudio</string>
+    <string name="audio_bitrate">Taxa de bits de áudio</string>
     <string name="countdown_label">Contagem regressiva</string>
     <string name="countdown_off">Desligada</string>
     <string name="storage_location_label">Local de armazenamento</string>
@@ -57,7 +57,7 @@
     <string name="floating_buttons_title">Botões rápidos visíveis</string>
     <string name="floating_btn_pause">Pausar / Retomar</string>
     <string name="floating_btn_mute">Silenciar microfone</string>
-    <string name="floating_btn_camera">Câmera PIP</string>
+    <string name="floating_btn_camera">Câmera PiP</string>
     <string name="floating_btn_draw">Desenho na tela</string>
     <string name="floating_btn_stop">Parar gravação</string>
 
@@ -84,16 +84,16 @@
     <string name="backend_root">Root</string>
     <string name="backend_none">Padrão (Sem privilégios)</string>
     <string name="backend_locked_note">O backend selecionado não pode ser alterado durante a gravação.</string>
-    <string name="backend_fallback_note">Se indisponível ou negado, a gravação normal continua disponível. O Android ainda pode pedir confirmação de captura dependendo do sistema e aparelho.</string>
+    <string name="backend_fallback_note">Se indisponível ou negado, a gravação normal continua disponível. O Android ainda pode pedir confirmação de captura dependendo do sistema e do aparelho.</string>
     <string name="backend_status_available">Disponível e autorizado</string>
     <string name="backend_status_installed_unauthorized">Instalado — Conceder acesso</string>
     <string name="backend_status_unavailable">Indisponível</string>
     <string name="backend_refresh">Atualizar status</string>
     <string name="backend_grant_all">Conceder permissões</string>
 
-    <string name="priv_show_taps">Mostrar toques auto</string>
+    <string name="priv_show_taps">Mostrar toques automaticamente</string>
     <string name="priv_show_taps_desc">Ativar indicador de toques ao gravar</string>
-    <string name="priv_immersive">Modo imersivo auto</string>
+    <string name="priv_immersive">Modo imersivo automático</string>
     <string name="priv_immersive_desc">Ocultar barras do sistema para gravações limpas</string>
     <string name="priv_enhanced_audio">Áudio interno aprimorado</string>
     <string name="priv_enhanced_audio_desc">Roteamento avançado de áudio interno via Shizuku</string>
@@ -104,10 +104,10 @@
     <string name="state_active">Ativo</string>
     <string name="state_needs_shizuku_root">Requer Shizuku ou Root</string>
     <string name="state_unavailable">Indisponível</string>
-    <string name="dhizuku_note">O Dhizuku usa seu serviço de proprietário do dispositivo e permissões já concedidas ao app. Opções de shell ficam indisponíveis salvo se concedidas antes via Shizuku ou Root.</string>
+    <string name="dhizuku_note">O Dhizuku usa o serviço de proprietário do dispositivo e as permissões já concedidas ao app. Opções de shell ficam indisponíveis, a menos que tenham sido concedidas antes via Shizuku ou Root.</string>
 
     <string name="library_empty_title">Nenhuma gravação ainda</string>
-    <string name="library_empty_desc">Toque em Iniciar gravação no Estúdio ou use o bloco de Configurações rápidas.</string>
+    <string name="library_empty_desc">Toque em Iniciar gravação de tela ou use o atalho nas Configurações rápidas.</string>
     <string name="recording_play">Reproduzir</string>
     <string name="recording_share">Compartilhar</string>
     <string name="recording_delete">Excluir</string>
@@ -119,16 +119,17 @@
     <string name="appearance_style_label">Estilo visual</string>
     <string name="style_liquid_glass">Liquid Glass</string>
     <string name="style_midnight_pulse">Azul Profundo</string>
+    <string name="style_citrus_breeze">Verde &amp; Laranja</string>
     <string name="preview_new_layout">Ver Preview</string>
     <string name="preview_citrus_button">Testar Preview (Verde &amp; Laranja)</string>
     <string name="preview_citrus_badge">Só no Preview (Não aplicado)</string>
-    <string name="preview_citrus_select_op">selecione uma nova operação</string>
-    <string name="preview_citrus_op_record">iniciar gravação de tela</string>
-    <string name="preview_citrus_op_stop">parar gravação ativa</string>
-    <string name="preview_citrus_op_audio">áudio: %s</string>
-    <string name="preview_citrus_op_profile">perfil de captura</string>
-    <string name="preview_citrus_op_floating">painel flutuante e pincel</string>
-    <string name="preview_citrus_chip_library">Vídeos e Fotos (%d)</string>
+    <string name="preview_citrus_select_op">Selecione uma operação</string>
+    <string name="preview_citrus_op_record">Iniciar gravação de tela</string>
+    <string name="preview_citrus_op_stop">Parar gravação ativa</string>
+    <string name="preview_citrus_op_audio">Áudio: %s</string>
+    <string name="preview_citrus_op_profile">Perfil de captura</string>
+    <string name="preview_citrus_op_floating">Painel flutuante e pincel</string>
+    <string name="preview_citrus_chip_library">Gravações (%d)</string>
     <string name="preview_citrus_chip_specs">%1$d FPS • %2$s</string>
     <string name="preview_citrus_recent_title">Atividade recente</string>
     <string name="preview_citrus_open_settings">Configurações</string>
@@ -150,19 +151,21 @@
 
     <string name="about_version">Versão</string>
     <string name="about_engine">Motor de captura</string>
-    <string name="about_engine_desc">MediaProjection nativo + Codificador por hardware</string>
+    <string name="about_engine_desc">MediaProjection nativo + codificador por hardware</string>
     <string name="about_licenses">Licenças de código aberto</string>
     <string name="about_contributors">Colaboradores</string>
+    <string name="about_contributors_desc">Equipe Rec. Cap e tradutores da comunidade (12 idiomas)</string>
     <string name="about_updates">Atualizações e novidades</string>
     <string name="about_check_updates">Verificar atualizações</string>
     <string name="about_up_to_date">Você está na versão mais recente (v1.0.0)</string>
     <string name="settings_about_desc">Rec. Cap v1.0.0 • Licenças e atualizações</string>
     <string name="btn_back">Voltar</string>
-    <string name="capture_profile_open_desc">Codec, FPS, bitrate, áudio e armazenamento</string>
+    <string name="capture_profile_open_desc">Codec, FPS, taxa de bits, áudio e armazenamento</string>
 
     <string name="notif_channel_name">Gravação de tela</string>
     <string name="notif_channel_desc">Controles para captura de tela ativa</string>
     <string name="notif_recording_title">Rec. Cap está gravando</string>
     <string name="notif_paused_title">Rec. Cap está pausado</string>
-    <string name="notif_tap_to_open">Toque para abrir o estúdio</string>
+    <string name="notif_tap_to_open">Toque para abrir o Rec. Cap</string>
+    <string name="error_projection_unavailable">Captura de tela indisponível</string>
 </resources>

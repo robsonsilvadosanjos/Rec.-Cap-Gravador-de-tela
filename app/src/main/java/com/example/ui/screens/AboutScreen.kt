@@ -109,7 +109,7 @@ fun AboutScreen(modifier: Modifier = Modifier) {
             Text(stringResource(R.string.about_contributors), style = MaterialTheme.typography.titleMedium)
           }
           Text(
-            text = "Rec. Cap Engineering & Community Translators (12 Languages)",
+            text = stringResource(R.string.about_contributors_desc),
             style = MaterialTheme.typography.bodyMedium,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
           )
