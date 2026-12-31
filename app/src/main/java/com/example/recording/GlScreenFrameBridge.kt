@@ -51,11 +51,13 @@ class GlScreenFrameBridge(
   @Volatile private var inputWidth = outputWidth
   @Volatile private var inputHeight = outputHeight
   @Volatile private var isPaused = false
+  @Volatile private var acceptingFrames = true
   @Volatile private var released = false
 
   private var pauseStartedNs = 0L
   private var totalPausedNs = 0L
   private var firstFrameNs = -1L
+  private var lastPresentedNs = -1L
   private val initialized = AtomicBoolean(false)
 
   private val texMatrix = FloatArray(16)
@@ -132,20 +134,33 @@ class GlScreenFrameBridge(
   }
 
   private fun drawLatestFrame() {
-    if (released || !initialized.get() || !encoderInputSurface.isValid) return
-    if (eglDisplay === EGL14.EGL_NO_DISPLAY || eglSurface === EGL14.EGL_NO_SURFACE) return
+    if (released || !acceptingFrames || !initialized.get() || !encoderInputSurface.isValid) return
+    if (eglDisplay === EGL14.EGL_NO_DISPLAY || eglSurface === EGL14.EGL_NO_SURFACE || eglContext === EGL14.EGL_NO_CONTEXT) return
+    if (EGL14.eglGetCurrentContext() != eglContext || EGL14.eglGetCurrentSurface(EGL14.EGL_DRAW) != eglSurface) {
+      if (!EGL14.eglMakeCurrent(eglDisplay, eglSurface, eglSurface, eglContext)) {
+        EGL14.eglGetError()
+        return
+      }
+    }
     val st = surfaceTexture ?: return
     runCatching {
       st.updateTexImage()
     }.onFailure { return }
 
-    if (isPaused) return
+    if (isPaused || !acceptingFrames) return
 
     val rawNs = st.timestamp.takeIf { it > 0L } ?: System.nanoTime()
     if (firstFrameNs < 0L) {
       firstFrameNs = rawNs
     }
-    val adjustedNs = (rawNs - firstFrameNs - totalPausedNs).coerceAtLeast(0L)
+    val baseAdjustedNs = (rawNs - firstFrameNs - totalPausedNs).coerceAtLeast(0L)
+    val monotonicNs =
+      if (lastPresentedNs < 0L) {
+        baseAdjustedNs
+      } else {
+        maxOf(baseAdjustedNs, lastPresentedNs + 1_000_000L)
+      }
+    lastPresentedNs = monotonicNs
 
     st.getTransformMatrix(texMatrix)
 
@@ -186,14 +201,29 @@ class GlScreenFrameBridge(
     GLES20.glDrawArrays(GLES20.GL_TRIANGLE_STRIP, 0, 4)
 
     if (supportsPresentationTime) {
-      EGLExt.eglPresentationTimeANDROID(eglDisplay, eglSurface, adjustedNs)
+      EGLExt.eglPresentationTimeANDROID(eglDisplay, eglSurface, monotonicNs)
     }
     EGL14.eglSwapBuffers(eglDisplay, eglSurface)
+  }
+
+  fun stopInput() {
+    if (released || !acceptingFrames) return
+    acceptingFrames = false
+    val latch = java.util.concurrent.CountDownLatch(1)
+    val posted =
+      glHandler.post {
+        runCatching { surfaceTexture?.setOnFrameAvailableListener(null) }
+        latch.countDown()
+      }
+    if (posted) {
+      runCatching { latch.await(400L, java.util.concurrent.TimeUnit.MILLISECONDS) }
+    }
   }
 
   fun release() {
     if (released) return
     released = true
+    acceptingFrames = false
     val latch = java.util.concurrent.CountDownLatch(1)
     glHandler.post {
       runCatching {

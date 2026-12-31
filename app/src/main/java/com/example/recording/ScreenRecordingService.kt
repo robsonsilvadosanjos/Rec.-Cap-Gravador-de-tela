@@ -67,6 +67,7 @@ class ScreenRecordingService : Service() {
   private var timerJob: Job? = null
   private var elapsedMs = 0L
   private var lastTickNs = 0L
+  private var isStopping = false
 
   override fun onCreate() {
     super.onCreate()
@@ -152,6 +153,7 @@ class ScreenRecordingService : Service() {
       val target = controller.recordingsRepository.createOutputTarget(config.videoCodec, config.customStorageUri)
       activeTarget = target
 
+      isStopping = false
       elapsedMs = 0L
       lastTickNs = System.nanoTime()
 
@@ -164,6 +166,11 @@ class ScreenRecordingService : Service() {
           onError = { msg ->
             serviceScope.launch {
               controller.updateSession { it.copy(errorMessage = msg) }
+              stopCapture()
+            }
+          },
+          onProjectionStopped = {
+            serviceScope.launch {
               stopCapture()
             }
           },
@@ -294,6 +301,8 @@ class ScreenRecordingService : Service() {
   }
 
   private fun stopCapture() {
+    if (isStopping) return
+    isStopping = true
     timerJob?.cancel()
     timerJob = null
 
